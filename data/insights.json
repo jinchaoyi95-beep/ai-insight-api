@@ -1,15 +1,38 @@
 {
-  "date": "20261128",
-  "updateTime": "2026-11-28T19:38:01.003Z",
+  "date": "20261129",
+  "updateTime": "2026-11-29T04:37:59.631Z",
   "headlines": [
     {
-      "id": "20261128_001",
+      "id": "20261129_001",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "originalTitle": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Sun, 29 Nov 2026 03:30:12 +0000",
+      "crawlDate": "2026-11-29",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/11/513611.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261129_002",
       "title": "200亿美元…史上最贵AI自媒体",
       "originalTitle": "200亿美元…史上最贵AI自媒体",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Sat, 28 Nov 2026 14:38:56 +0000",
-      "crawlDate": "2026-11-28",
+      "crawlDate": "2026-11-29",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -26,36 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261128_002",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "originalTitle": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Sat, 28 Nov 2026 14:12:50 +0000",
-      "crawlDate": "2026-11-28",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513535.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261128_003",
+      "id": "20261129_003",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "originalTitle": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "category": "image-video",
       "categoryName": "AI绘画/视频",
       "publishDate": "Fri, 27 Nov 2026 00:00:00 GMT",
-      "crawlDate": "2026-11-28",
+      "crawlDate": "2026-11-29",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -74,13 +74,36 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261128_q001",
+      "id": "20261129_q001",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "originalTitle": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Sat, 28 Nov 2026 14:12:50 +0000",
+      "crawlDate": "2026-11-29",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/11/513535.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261129_q002",
       "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
       "originalTitle": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Sat, 28 Nov 2026 12:53:02 +0000",
-      "crawlDate": "2026-11-28",
+      "crawlDate": "2026-11-29",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -97,13 +120,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261128_q002",
+      "id": "20261129_q003",
       "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "originalTitle": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 27 Nov 2026 13:00:00 +0000",
-      "crawlDate": "2026-11-28",
+      "crawlDate": "2026-11-29",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -120,13 +143,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261128_q003",
+      "id": "20261129_q004",
       "title": "How cutting-edge prosthetics can help probe the human mind",
       "originalTitle": "How cutting-edge prosthetics can help probe the human mind",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 27 Nov 2026 10:00:00 +0000",
-      "crawlDate": "2026-11-28",
+      "crawlDate": "2026-11-29",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -143,7 +166,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 6,
+  "total": 7,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
