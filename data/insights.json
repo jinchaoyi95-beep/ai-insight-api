@@ -1,38 +1,61 @@
 {
-  "date": "20261129",
-  "updateTime": "2026-11-29T20:00:14.249Z",
+  "date": "20261130",
+  "updateTime": "2026-11-30T05:07:54.801Z",
   "headlines": [
     {
-      "id": "20261129_001",
-      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-      "originalTitle": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "id": "20261130_001",
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "originalTitle": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Sun, 29 Nov 2026 14:27:27 +0000",
-      "crawlDate": "2026-11-29",
+      "publishDate": "Mon, 30 Nov 2026 03:49:14 +0000",
+      "crawlDate": "2026-11-30",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513767.html"
+        "url": "https://www.qbitai.com/2026/11/513824.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261129_002",
+      "id": "20261130_002",
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "originalTitle": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Mon, 30 Nov 2026 03:41:09 +0000",
+      "crawlDate": "2026-11-30",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/11/513820.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261130_003",
       "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
       "originalTitle": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Sun, 29 Nov 2026 14:27:14 +0000",
-      "crawlDate": "2026-11-29",
+      "crawlDate": "2026-11-30",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -47,86 +70,63 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261129_003",
-      "title": "腾讯AI赛马：WorkBuddy已立",
-      "originalTitle": "腾讯AI赛马：WorkBuddy已立",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Sun, 29 Nov 2026 06:48:54 +0000",
-      "crawlDate": "2026-11-29",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513721.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "腾讯AI赛马：WorkBuddy已立。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261129_004",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "originalTitle": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "category": "image-video",
-      "categoryName": "AI绘画/视频",
-      "publishDate": "Fri, 27 Nov 2026 00:00:00 GMT",
-      "crawlDate": "2026-11-29",
-      "source": {
-        "name": "Hugging Face",
-        "type": "官方",
-        "url": "https://huggingface.co/blog/video-trainium3"
-      },
-      "tags": [
-        "官方",
-        "AI绘画/视频"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
   "quickBrowse": [
     {
-      "id": "20261129_q001",
-      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-      "originalTitle": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "id": "20261130_q001",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "originalTitle": "3年20倍，自动驾驶卡车开始收「复利」",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Sun, 29 Nov 2026 06:37:47 +0000",
-      "crawlDate": "2026-11-29",
+      "publishDate": "Mon, 30 Nov 2026 00:41:41 +0000",
+      "crawlDate": "2026-11-30",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513695.html"
+        "url": "https://www.qbitai.com/2026/11/513789.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "“AI股神”167页内部信曝光：A社之外，皆为输家。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "3年20倍，自动驾驶卡车开始收「复利」。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261129_q002",
+      "id": "20261130_q002",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "originalTitle": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Sun, 29 Nov 2026 14:27:27 +0000",
+      "crawlDate": "2026-11-30",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/11/513767.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261130_q003",
       "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "originalTitle": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 27 Nov 2026 13:00:00 +0000",
-      "crawlDate": "2026-11-29",
+      "crawlDate": "2026-11-30",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -143,13 +143,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261129_q003",
+      "id": "20261130_q004",
       "title": "How cutting-edge prosthetics can help probe the human mind",
       "originalTitle": "How cutting-edge prosthetics can help probe the human mind",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 27 Nov 2026 10:00:00 +0000",
-      "crawlDate": "2026-11-29",
+      "crawlDate": "2026-11-30",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
