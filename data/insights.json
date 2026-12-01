@@ -1,6 +1,6 @@
 {
   "date": "20261201",
-  "updateTime": "2026-12-01T01:16:17.339Z",
+  "updateTime": "2026-12-01T13:03:01.924Z",
   "headlines": [
     {
       "id": "20261201_001",
@@ -50,52 +50,100 @@
     },
     {
       "id": "20261201_003",
-      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-      "originalTitle": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "originalTitle": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Tue, 01 Dec 2026 00:33:12 +0000",
+      "publishDate": "Tue, 01 Dec 2026 10:30:08 +0000",
       "crawlDate": "2026-12-01",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/514008.html"
+        "url": "https://www.qbitai.com/2026/12/514239.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261201_004",
-      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "originalTitle": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Mon, 30 Nov 2026 08:37:57 +0000",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "originalTitle": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Tue, 01 Dec 2026 09:25:58 +0000",
       "crawlDate": "2026-12-01",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513915.html"
+        "url": "https://www.qbitai.com/2026/12/514133.html"
       },
       "tags": [
         "媒体",
-        "大语言模型"
+        "科研突破"
       ],
       "isHeadline": true,
-      "coreInsight": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261201_005",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "originalTitle": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Tue, 01 Dec 2026 05:02:59 +0000",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/514127.html"
+      },
+      "tags": [
+        "媒体",
+        "开发工具"
+      ],
+      "isHeadline": true,
+      "coreInsight": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    }
+  ],
+  "quickBrowse": [
+    {
+      "id": "20261201_q001",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "originalTitle": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Tue, 01 Dec 2026 04:01:15 +0000",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/514115.html"
+      },
+      "tags": [
+        "媒体",
+        "科研突破"
+      ],
+      "isHeadline": false,
+      "coreInsight": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261201_q002",
       "title": "How agents are reshaping software engineering",
       "originalTitle": "How agents are reshaping software engineering",
       "category": "agent",
@@ -111,16 +159,14 @@
         "官方",
         "Agent"
       ],
-      "isHeadline": true,
+      "isHeadline": false,
       "coreInsight": "How agents are reshaping software engineering。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
+    },
     {
-      "id": "20261201_q001",
+      "id": "20261201_q003",
       "title": "We're rolling out a new model training control for Search Services History.",
       "originalTitle": "We're rolling out a new model training control for Search Services History.",
       "category": "company",
@@ -143,7 +189,53 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261201_q002",
+      "id": "20261201_q004",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "originalTitle": "Raising the stakes for enterprise networks with AI modernization",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+      },
+      "tags": [
+        "媒体",
+        "Agent"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Raising the stakes for enterprise networks with AI modernization。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261201_q005",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "originalTitle": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Tue, 01 Dec 2026 10:25:16 +0000",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+      },
+      "tags": [
+        "媒体",
+        "科研突破"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261201_q006",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "originalTitle": "AI has helped crack the No. 1 problem in math. What now?",
       "category": "application",
@@ -164,55 +256,9 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261201_q003",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "originalTitle": "Here’s what you need to know about AI’s potential threat to encryption",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Mon, 30 Nov 2026 16:40:30 +0000",
-      "crawlDate": "2026-12-01",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Here’s what you need to know about AI’s potential threat to encryption。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261201_q004",
-      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-      "originalTitle": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Mon, 30 Nov 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-01",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "The Download: AI’s prediction revolution and Starlink’s Iran controversy。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 9,
+  "total": 11,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
