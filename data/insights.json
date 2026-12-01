@@ -1,72 +1,118 @@
 {
-  "date": "20261130",
-  "updateTime": "2026-11-30T05:07:54.801Z",
+  "date": "20261201",
+  "updateTime": "2026-12-01T01:16:17.339Z",
   "headlines": [
     {
-      "id": "20261130_001",
-      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-      "originalTitle": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Mon, 30 Nov 2026 03:49:14 +0000",
-      "crawlDate": "2026-11-30",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513824.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261130_002",
-      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-      "originalTitle": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Mon, 30 Nov 2026 03:41:09 +0000",
-      "crawlDate": "2026-11-30",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513820.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261130_003",
-      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-      "originalTitle": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "id": "20261201_001",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "originalTitle": "Netomi unlocks the agentic web for the enterprise",
       "category": "agent",
       "categoryName": "Agent",
-      "publishDate": "Sun, 29 Nov 2026 14:27:14 +0000",
-      "crawlDate": "2026-11-30",
+      "publishDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "crawlDate": "2026-12-01",
       "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513753.html"
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/netomi-2026"
       },
       "tags": [
-        "媒体",
+        "官方",
         "Agent"
       ],
       "isHeadline": true,
-      "coreInsight": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Netomi unlocks the agentic web for the enterprise。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261201_002",
+      "title": "People must remain in control of the future",
+      "originalTitle": "People must remain in control of the future",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "People must remain in control of the future。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261201_003",
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "originalTitle": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 01 Dec 2026 00:33:12 +0000",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/514008.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261201_004",
+      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+      "originalTitle": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Mon, 30 Nov 2026 08:37:57 +0000",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/11/513915.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261201_005",
+      "title": "How agents are reshaping software engineering",
+      "originalTitle": "How agents are reshaping software engineering",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+      },
+      "tags": [
+        "官方",
+        "Agent"
+      ],
+      "isHeadline": true,
+      "coreInsight": "How agents are reshaping software engineering。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -74,99 +120,99 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261130_q001",
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
-      "originalTitle": "3年20倍，自动驾驶卡车开始收「复利」",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Mon, 30 Nov 2026 00:41:41 +0000",
-      "crawlDate": "2026-11-30",
+      "id": "20261201_q001",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "originalTitle": "We're rolling out a new model training control for Search Services History.",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "crawlDate": "2026-12-01",
       "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513789.html"
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
       },
       "tags": [
-        "媒体",
-        "大语言模型"
+        "官方",
+        "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "3年20倍，自动驾驶卡车开始收「复利」。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "We're rolling out a new model training control for Search Services History.。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261130_q002",
-      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-      "originalTitle": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Sun, 29 Nov 2026 14:27:27 +0000",
-      "crawlDate": "2026-11-30",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/11/513767.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261130_q003",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "originalTitle": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Fri, 27 Nov 2026 13:00:00 +0000",
-      "crawlDate": "2026-11-30",
+      "id": "20261201_q002",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "originalTitle": "AI has helped crack the No. 1 problem in math. What now?",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Mon, 30 Nov 2026 18:19:07 +0000",
+      "crawlDate": "2026-12-01",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
       },
       "tags": [
         "媒体",
-        "大语言模型"
+        "应用落地"
       ],
       "isHeadline": false,
-      "coreInsight": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "AI has helped crack the No. 1 problem in math. What now?。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261130_q004",
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "originalTitle": "How cutting-edge prosthetics can help probe the human mind",
+      "id": "20261201_q003",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "originalTitle": "Here’s what you need to know about AI’s potential threat to encryption",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Fri, 27 Nov 2026 10:00:00 +0000",
-      "crawlDate": "2026-11-30",
+      "publishDate": "Mon, 30 Nov 2026 16:40:30 +0000",
+      "crawlDate": "2026-12-01",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
+        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "How cutting-edge prosthetics can help probe the human mind。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Here’s what you need to know about AI’s potential threat to encryption。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261201_q004",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "originalTitle": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Mon, 30 Nov 2026 13:10:00 +0000",
+      "crawlDate": "2026-12-01",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "The Download: AI’s prediction revolution and Starlink’s Iran controversy。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 7,
+  "total": 9,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
