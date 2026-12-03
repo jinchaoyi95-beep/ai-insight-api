@@ -1,9 +1,78 @@
 {
   "date": "20261203",
-  "updateTime": "2026-12-03T14:37:12.363Z",
+  "updateTime": "2026-12-03T22:50:29.124Z",
   "headlines": [
     {
       "id": "20261203_001",
+      "title": "How we measure alignment",
+      "originalTitle": "How we measure alignment",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "crawlDate": "2026-12-03",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/how-we-measure-alignment"
+      },
+      "tags": [
+        "官方",
+        "应用落地"
+      ],
+      "isHeadline": true,
+      "coreInsight": "How we measure alignment。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261203_002",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "crawlDate": "2026-12-03",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/intuit"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Intuit and OpenAI build NightFalcon to secure complex workflows。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261203_003",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "crawlDate": "2026-12-03",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/pillsbury"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Pillsbury is rethinking access to its collective legal knowledge。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261203_004",
       "title": "The demand for frontier intelligence",
       "originalTitle": "The demand for frontier intelligence",
       "category": "research",
@@ -26,93 +95,24 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261203_002",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Wed, 02 Dec 2026 01:05:00 GMT",
-      "crawlDate": "2026-12-03",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/expanding-our-salesforce-partnership"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261203_003",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "originalTitle": "Joint statement on transition to post-quantum cryptography",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-03",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Joint statement on transition to post-quantum cryptography。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261203_004",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "originalTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Wed, 02 Dec 2026 15:59:23 GMT",
-      "crawlDate": "2026-12-03",
-      "source": {
-        "name": "Hugging Face",
-        "type": "官方",
-        "url": "https://huggingface.co/blog/allenai/molmoweb2"
-      },
-      "tags": [
-        "官方",
-        "Agent"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
       "id": "20261203_005",
-      "title": "How agents are reshaping software engineering",
-      "originalTitle": "How agents are reshaping software engineering",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "originalTitle": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 03 Dec 2026 06:41:33 +0000",
       "crawlDate": "2026-12-03",
       "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/514545.html"
       },
       "tags": [
-        "官方",
-        "Agent"
+        "媒体",
+        "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "How agents are reshaping software engineering。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -121,46 +121,46 @@
   "quickBrowse": [
     {
       "id": "20261203_q001",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "originalTitle": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "originalTitle": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Wed, 02 Dec 2026 13:14:04 +0000",
       "crawlDate": "2026-12-03",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/business/customer-stories/godaddy"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/514522.html"
       },
       "tags": [
-        "官方",
-        "企业动态"
+        "媒体",
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "How GoDaddy brings OpenAI Daybreak into everyday security work。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261203_q002",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "originalTitle": "We're rolling out a new model training control for Search Services History.",
+      "title": "The latest AI news we announced in November 2026",
+      "originalTitle": "The latest AI news we announced in November 2026",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "publishDate": "Thu, 03 Dec 2026 17:00:00 +0000",
       "crawlDate": "2026-12-03",
       "source": {
         "name": "Google AI",
         "type": "官方",
-        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
       },
       "tags": [
         "官方",
         "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "We're rolling out a new model training control for Search Services History.。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "The latest AI news we announced in November 2026。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
