@@ -1,201 +1,84 @@
 {
-  "date": "20261202",
-  "updateTime": "2026-12-02T19:10:20.195Z",
+  "date": "20261203",
+  "updateTime": "2026-12-03T14:37:12.363Z",
   "headlines": [
     {
-      "id": "20261202_001",
-      "title": "Bringing dots to more people in ChatGPT",
-      "originalTitle": "Bringing dots to more people in ChatGPT",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-02",
+      "id": "20261203_001",
+      "title": "The demand for frontier intelligence",
+      "originalTitle": "The demand for frontier intelligence",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "crawlDate": "2026-12-03",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
       },
       "tags": [
         "官方",
-        "应用落地"
+        "科研突破"
       ],
       "isHeadline": true,
-      "coreInsight": "Bringing dots to more people in ChatGPT。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "The demand for frontier intelligence。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261202_002",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "originalTitle": "OpenAI and AWS expand partnership at re:Invent",
+      "id": "20261203_002",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Tue, 01 Dec 2026 16:30:00 GMT",
-      "crawlDate": "2026-12-02",
+      "publishDate": "Wed, 02 Dec 2026 01:05:00 GMT",
+      "crawlDate": "2026-12-03",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership"
       },
       "tags": [
         "官方",
         "企业动态"
       ],
       "isHeadline": true,
-      "coreInsight": "OpenAI and AWS expand partnership at re:Invent。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261202_003",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "originalTitle": "Netomi unlocks the agentic web for the enterprise",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-02",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/business/customer-stories/netomi-2026"
-      },
-      "tags": [
-        "官方",
-        "Agent"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Netomi unlocks the agentic web for the enterprise。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261202_004",
-      "title": "People must remain in control of the future",
-      "originalTitle": "People must remain in control of the future",
+      "id": "20261203_003",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "originalTitle": "Joint statement on transition to post-quantum cryptography",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-02",
+      "publishDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "crawlDate": "2026-12-03",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
       },
       "tags": [
         "官方",
         "企业动态"
       ],
       "isHeadline": true,
-      "coreInsight": "People must remain in control of the future。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Joint statement on transition to post-quantum cryptography。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261202_005",
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "originalTitle": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Wed, 02 Dec 2026 13:14:04 +0000",
-      "crawlDate": "2026-12-02",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/514522.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
-    {
-      "id": "20261202_q001",
-      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-      "originalTitle": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Wed, 02 Dec 2026 09:03:48 +0000",
-      "crawlDate": "2026-12-02",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/514512.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261202_q002",
-      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-      "originalTitle": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Wed, 02 Dec 2026 06:36:55 +0000",
-      "crawlDate": "2026-12-02",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/514476.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261202_q003",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "originalTitle": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Wed, 02 Dec 2026 06:22:10 +0000",
-      "crawlDate": "2026-12-02",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/514404.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261202_q004",
+      "id": "20261203_004",
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "originalTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Wed, 02 Dec 2026 15:59:23 GMT",
-      "crawlDate": "2026-12-02",
+      "crawlDate": "2026-12-03",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -205,20 +88,20 @@
         "官方",
         "Agent"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261202_q005",
+      "id": "20261203_005",
       "title": "How agents are reshaping software engineering",
       "originalTitle": "How agents are reshaping software engineering",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-02",
+      "crawlDate": "2026-12-03",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -228,20 +111,45 @@
         "官方",
         "Agent"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "How agents are reshaping software engineering。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    }
+  ],
+  "quickBrowse": [
+    {
+      "id": "20261203_q001",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "originalTitle": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-03",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/godaddy"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": false,
+      "coreInsight": "How GoDaddy brings OpenAI Daybreak into everyday security work。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261202_q006",
+      "id": "20261203_q002",
       "title": "We're rolling out a new model training control for Search Services History.",
       "originalTitle": "We're rolling out a new model training control for Search Services History.",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Mon, 30 Nov 2026 15:00:00 +0000",
-      "crawlDate": "2026-12-02",
+      "crawlDate": "2026-12-03",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -258,53 +166,76 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261202_q007",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "originalTitle": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "id": "20261203_q003",
+      "title": "Rethinking governance for AI at scale",
+      "originalTitle": "Rethinking governance for AI at scale",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Wed, 02 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-02",
+      "publishDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "crawlDate": "2026-12-03",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Rethinking governance for AI at scale。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261202_q008",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "originalTitle": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Wed, 02 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-02",
+      "id": "20261203_q004",
+      "title": "Building for two complementary modes of AI work",
+      "originalTitle": "Building for two complementary modes of AI work",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "crawlDate": "2026-12-03",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
       },
       "tags": [
         "媒体",
-        "应用落地"
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Building for two complementary modes of AI work。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261203_q005",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "originalTitle": "The Download: A renewables power couple and encryption alarm bells",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 03 Dec 2026 13:10:00 +0000",
+      "crawlDate": "2026-12-03",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "The Download: A renewables power couple and encryption alarm bells。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 13,
+  "total": 10,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
