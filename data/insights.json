@@ -1,15 +1,38 @@
 {
-  "date": "20261203",
-  "updateTime": "2026-12-03T22:50:29.124Z",
+  "date": "20261204",
+  "updateTime": "2026-12-04T20:24:47.259Z",
   "headlines": [
     {
-      "id": "20261203_001",
+      "id": "20261204_001",
+      "title": "Expanding AI access for California’s public servants",
+      "originalTitle": "Expanding AI access for California’s public servants",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "crawlDate": "2026-12-04",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/expanding-ai-access-california-government"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Expanding AI access for California’s public servants。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261204_002",
       "title": "How we measure alignment",
       "originalTitle": "How we measure alignment",
       "category": "application",
       "categoryName": "应用落地",
       "publishDate": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-03",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261203_002",
+      "id": "20261204_003",
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "crawlDate": "2026-12-03",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,13 +72,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261203_003",
+      "id": "20261204_004",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-03",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -72,13 +95,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261203_004",
+      "id": "20261204_005",
       "title": "The demand for frontier intelligence",
       "originalTitle": "The demand for frontier intelligence",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "crawlDate": "2026-12-03",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -93,63 +116,86 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261203_005",
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "originalTitle": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 03 Dec 2026 06:41:33 +0000",
-      "crawlDate": "2026-12-03",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/514545.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
   "quickBrowse": [
     {
-      "id": "20261203_q001",
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "originalTitle": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "id": "20261204_q001",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "originalTitle": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Wed, 02 Dec 2026 13:14:04 +0000",
-      "crawlDate": "2026-12-03",
+      "publishDate": "Fri, 04 Dec 2026 06:37:47 +0000",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/514522.html"
+        "url": "https://www.qbitai.com/2026/12/515018.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261203_q002",
+      "id": "20261204_q002",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "originalTitle": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 04 Dec 2026 06:30:35 +0000",
+      "crawlDate": "2026-12-04",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/514978.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261204_q003",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "originalTitle": "Ash: a leading Physical AI model built for the edge",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 04 Dec 2026 15:30:06 GMT",
+      "crawlDate": "2026-12-04",
+      "source": {
+        "name": "Hugging Face",
+        "type": "官方",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Ash: a leading Physical AI model built for the edge。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261204_q004",
       "title": "The latest AI news we announced in November 2026",
       "originalTitle": "The latest AI news we announced in November 2026",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-03",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -166,76 +212,76 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261203_q003",
-      "title": "Rethinking governance for AI at scale",
-      "originalTitle": "Rethinking governance for AI at scale",
+      "id": "20261204_q005",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "originalTitle": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "crawlDate": "2026-12-03",
+      "publishDate": "Fri, 04 Dec 2026 13:10:00 +0000",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "Rethinking governance for AI at scale。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "The Download: Air-breathing satellites and AI’s drug industry takeover。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261203_q004",
-      "title": "Building for two complementary modes of AI work",
-      "originalTitle": "Building for two complementary modes of AI work",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "crawlDate": "2026-12-03",
+      "id": "20261204_q006",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "originalTitle": "Here’s how AI is hijacking the drug industry from the inside",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
       },
       "tags": [
         "媒体",
-        "大语言模型"
+        "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "Building for two complementary modes of AI work。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Here’s how AI is hijacking the drug industry from the inside。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261203_q005",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "originalTitle": "The Download: A renewables power couple and encryption alarm bells",
+      "id": "20261204_q007",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Thu, 03 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-03",
+      "publishDate": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "crawlDate": "2026-12-04",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "The Download: A renewables power couple and encryption alarm bells。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Air-breathing engines are in a race for the lowest Earth orbits。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 10,
+  "total": 12,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
