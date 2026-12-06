@@ -1,6 +1,6 @@
 {
   "date": "20261206",
-  "updateTime": "2026-12-06T04:52:07.262Z",
+  "updateTime": "2026-12-06T19:57:06.687Z",
   "headlines": [
     {
       "id": "20261206_001",
@@ -73,54 +73,6 @@
     },
     {
       "id": "20261206_004",
-      "title": "How we measure alignment",
-      "originalTitle": "How we measure alignment",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-06",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/how-we-measure-alignment"
-      },
-      "tags": [
-        "官方",
-        "应用落地"
-      ],
-      "isHeadline": true,
-      "coreInsight": "How we measure alignment。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261206_005",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "crawlDate": "2026-12-06",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/business/customer-stories/intuit"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Intuit and OpenAI build NightFalcon to secure complex workflows。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
-    {
-      "id": "20261206_q001",
       "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
       "originalTitle": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
       "category": "agent",
@@ -136,14 +88,14 @@
         "媒体",
         "Agent"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_q002",
+      "id": "20261206_005",
       "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
       "originalTitle": "Claude预训练loss曲线公开！烧掉的算力远低预期",
       "category": "company",
@@ -159,14 +111,16 @@
         "媒体",
         "企业动态"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "Claude预训练loss曲线公开！烧掉的算力远低预期。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
+    }
+  ],
+  "quickBrowse": [
     {
-      "id": "20261206_q003",
+      "id": "20261206_q001",
       "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
       "originalTitle": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
       "category": "agent",
@@ -189,7 +143,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_q004",
+      "id": "20261206_q002",
       "title": "Ash: a leading Physical AI model built for the edge",
       "originalTitle": "Ash: a leading Physical AI model built for the edge",
       "category": "llm",
@@ -212,30 +166,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_q005",
-      "title": "The latest AI news we announced in November 2026",
-      "originalTitle": "The latest AI news we announced in November 2026",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-06",
-      "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": false,
-      "coreInsight": "The latest AI news we announced in November 2026。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261206_q006",
+      "id": "20261206_q003",
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "originalTitle": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "category": "llm",
@@ -258,7 +189,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_q007",
+      "id": "20261206_q004",
       "title": "Here’s how AI is hijacking the drug industry from the inside",
       "originalTitle": "Here’s how AI is hijacking the drug industry from the inside",
       "category": "company",
@@ -281,7 +212,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_q008",
+      "id": "20261206_q005",
       "title": "Air-breathing engines are in a race for the lowest Earth orbits",
       "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits",
       "category": "llm",
@@ -304,7 +235,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 13,
+  "total": 10,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
