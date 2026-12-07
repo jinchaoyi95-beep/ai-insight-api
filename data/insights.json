@@ -1,15 +1,15 @@
 {
-  "date": "20261206",
-  "updateTime": "2026-12-06T19:57:06.687Z",
+  "date": "20261207",
+  "updateTime": "2026-12-07T05:13:01.983Z",
   "headlines": [
     {
-      "id": "20261206_001",
+      "id": "20261207_001",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "crawlDate": "2026-12-06",
+      "crawlDate": "2026-12-07",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +26,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_002",
+      "id": "20261207_002",
       "title": "Expanding AI access for California’s public servants",
       "originalTitle": "Expanding AI access for California’s public servants",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "crawlDate": "2026-12-06",
+      "crawlDate": "2026-12-07",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,36 +49,36 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_003",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "originalTitle": "Sierra completes 3 months of work in 2 days with Codex",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-06",
+      "id": "20261207_003",
+      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+      "originalTitle": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Mon, 07 Dec 2026 03:47:18 +0000",
+      "crawlDate": "2026-12-07",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/515631.html"
       },
       "tags": [
-        "官方",
-        "开发工具"
+        "媒体",
+        "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "Sierra completes 3 months of work in 2 days with Codex。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_004",
+      "id": "20261207_004",
       "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
       "originalTitle": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Sun, 06 Dec 2026 04:13:24 +0000",
-      "crawlDate": "2026-12-06",
+      "crawlDate": "2026-12-07",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -95,24 +95,24 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_005",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "originalTitle": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "id": "20261207_005",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "originalTitle": "Here’s how AI is hijacking the drug industry from the inside",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Sat, 05 Dec 2026 09:19:34 +0000",
-      "crawlDate": "2026-12-06",
+      "publishDate": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "crawlDate": "2026-12-07",
       "source": {
-        "name": "量子位",
+        "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/515539.html"
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
       },
       "tags": [
         "媒体",
         "企业动态"
       ],
       "isHeadline": true,
-      "coreInsight": "Claude预训练loss曲线公开！烧掉的算力远低预期。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Here’s how AI is hijacking the drug industry from the inside。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -120,36 +120,36 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261206_q001",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "originalTitle": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Sat, 05 Dec 2026 09:13:19 +0000",
-      "crawlDate": "2026-12-06",
+      "id": "20261207_q001",
+      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+      "originalTitle": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Mon, 07 Dec 2026 03:25:08 +0000",
+      "crawlDate": "2026-12-07",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/515519.html"
+        "url": "https://www.qbitai.com/2026/12/515608.html"
       },
       "tags": [
         "媒体",
-        "Agent"
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_q002",
+      "id": "20261207_q002",
       "title": "Ash: a leading Physical AI model built for the edge",
       "originalTitle": "Ash: a leading Physical AI model built for the edge",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 04 Dec 2026 15:30:06 GMT",
-      "crawlDate": "2026-12-06",
+      "crawlDate": "2026-12-07",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -166,13 +166,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_q003",
+      "id": "20261207_q003",
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "originalTitle": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 04 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-06",
+      "crawlDate": "2026-12-07",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -189,36 +189,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261206_q004",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "originalTitle": "Here’s how AI is hijacking the drug industry from the inside",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-06",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-      },
-      "tags": [
-        "媒体",
-        "企业动态"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Here’s how AI is hijacking the drug industry from the inside。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261206_q005",
+      "id": "20261207_q004",
       "title": "Air-breathing engines are in a race for the lowest Earth orbits",
       "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-06",
+      "crawlDate": "2026-12-07",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -235,7 +212,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 10,
+  "total": 9,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
