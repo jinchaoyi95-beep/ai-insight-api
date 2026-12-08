@@ -1,9 +1,101 @@
 {
   "date": "20261208",
-  "updateTime": "2026-12-08T09:00:59.612Z",
+  "updateTime": "2026-12-08T23:12:31.854Z",
   "headlines": [
     {
       "id": "20261208_001",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "crawlDate": "2026-12-08",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/vulnerability-response-with-ai"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Scaling a coordinated response to critical vulnerabilities。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261208_002",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "crawlDate": "2026-12-08",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+      },
+      "tags": [
+        "官方",
+        "开发工具"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Perplexity builds and secures AI search with Codex and Daybreak。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261208_003",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "originalTitle": "Millennium expands access to OpenAI models and expertise",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "crawlDate": "2026-12-08",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/millennium-expands-openai-access"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Millennium expands access to OpenAI models and expertise。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261208_004",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "originalTitle": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 08 Dec 2026 15:31:18 +0000",
+      "crawlDate": "2026-12-08",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/516032.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261208_005",
       "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
       "originalTitle": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
       "category": "llm",
@@ -24,32 +116,34 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
+    }
+  ],
+  "quickBrowse": [
     {
-      "id": "20261208_002",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "originalTitle": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Tue, 08 Dec 2026 02:58:28 +0000",
+      "id": "20261208_q001",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Tue, 08 Dec 2026 17:00:00 +0000",
       "crawlDate": "2026-12-08",
       "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/515936.html"
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
       },
       "tags": [
-        "媒体",
-        "大语言模型"
+        "官方",
+        "企业动态"
       ],
-      "isHeadline": true,
-      "coreInsight": "当算力狂奔，谁来调度数据中心的”算电热冷”？。该技术值得关注，建议评估其落地可行性。",
+      "isHeadline": false,
+      "coreInsight": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_003",
+      "id": "20261208_q002",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "category": "company",
@@ -65,108 +159,60 @@
         "官方",
         "企业动态"
       ],
-      "isHeadline": true,
+      "isHeadline": false,
       "coreInsight": "Join Google and Kaggle’s new AI Evaluation Intensive。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_004",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "originalTitle": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Mon, 07 Dec 2026 18:28:21 +0000",
-      "crawlDate": "2026-12-08",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-      },
-      "tags": [
-        "媒体",
-        "应用落地"
-      ],
-      "isHeadline": true,
-      "coreInsight": "AI’s cryptography scare exposed a communication problem that isn’t going away。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261208_005",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "originalTitle": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Mon, 07 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-08",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
-      },
-      "tags": [
-        "媒体",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "The Download: OpenAI’s chief scientist has an AI slowdown plan。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
-    {
-      "id": "20261208_q001",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "originalTitle": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "id": "20261208_q003",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "originalTitle": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Tue, 08 Dec 2026 02:50:12 +0000",
+      "publishDate": "Tue, 08 Dec 2026 17:00:00 +0000",
       "crawlDate": "2026-12-08",
       "source": {
-        "name": "量子位",
+        "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/515914.html"
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "The creator of Pokémon Go has built an AI model that mirrors the real world。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_q002",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "originalTitle": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Mon, 07 Dec 2026 11:21:08 +0000",
+      "id": "20261208_q004",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "originalTitle": "The Download: The retro tech revival and AI’s communication problem",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 08 Dec 2026 13:10:00 +0000",
       "crawlDate": "2026-12-08",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
       },
       "tags": [
         "媒体",
-        "企业动态"
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "OpenAI’s chief scientist: “We must establish a stopping point”。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "The Download: The retro tech revival and AI’s communication problem。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 7,
+  "total": 9,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
