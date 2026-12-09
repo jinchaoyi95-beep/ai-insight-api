@@ -1,15 +1,15 @@
 {
-  "date": "20261208",
-  "updateTime": "2026-12-08T23:12:31.854Z",
+  "date": "20261209",
+  "updateTime": "2026-12-09T08:34:58.538Z",
   "headlines": [
     {
-      "id": "20261208_001",
+      "id": "20261209_001",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "crawlDate": "2026-12-08",
+      "crawlDate": "2026-12-09",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +26,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_002",
+      "id": "20261209_002",
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
       "category": "devtool",
       "categoryName": "开发工具",
       "publishDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-08",
+      "crawlDate": "2026-12-09",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,13 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_003",
+      "id": "20261209_003",
       "title": "Millennium expands access to OpenAI models and expertise",
       "originalTitle": "Millennium expands access to OpenAI models and expertise",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "crawlDate": "2026-12-08",
+      "crawlDate": "2026-12-09",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -72,13 +72,36 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_004",
+      "id": "20261209_004",
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "originalTitle": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Wed, 09 Dec 2026 06:37:56 +0000",
+      "crawlDate": "2026-12-09",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/516096.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261209_005",
       "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
       "originalTitle": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Tue, 08 Dec 2026 15:31:18 +0000",
-      "crawlDate": "2026-12-08",
+      "crawlDate": "2026-12-09",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -93,40 +116,17 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261208_005",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "originalTitle": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Tue, 08 Dec 2026 05:59:40 +0000",
-      "crawlDate": "2026-12-08",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/515954.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
   "quickBrowse": [
     {
-      "id": "20261208_q001",
+      "id": "20261209_q001",
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-08",
+      "crawlDate": "2026-12-09",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -143,13 +143,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_q002",
+      "id": "20261209_q002",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Mon, 07 Dec 2026 18:00:00 +0000",
-      "crawlDate": "2026-12-08",
+      "crawlDate": "2026-12-09",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -166,13 +166,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_q003",
+      "id": "20261209_q003",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "originalTitle": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-08",
+      "crawlDate": "2026-12-09",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -189,13 +189,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261208_q004",
+      "id": "20261209_q004",
       "title": "The Download: The retro tech revival and AI’s communication problem",
       "originalTitle": "The Download: The retro tech revival and AI’s communication problem",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Tue, 08 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-08",
+      "crawlDate": "2026-12-09",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
