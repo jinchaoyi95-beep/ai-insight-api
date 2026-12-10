@@ -1,6 +1,6 @@
 {
   "date": "20261210",
-  "updateTime": "2026-12-10T02:31:44.558Z",
+  "updateTime": "2026-12-10T12:02:39.852Z",
   "headlines": [
     {
       "id": "20261210_001",
@@ -121,69 +121,69 @@
   "quickBrowse": [
     {
       "id": "20261210_q001",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "originalTitle": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Wed, 09 Dec 2026 15:49:30 +0000",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "originalTitle": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Thu, 10 Dec 2026 10:39:10 +0000",
       "crawlDate": "2026-12-10",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516225.html"
+        "url": "https://www.qbitai.com/2026/12/516410.html"
       },
       "tags": [
         "媒体",
-        "大语言模型"
+        "Agent"
       ],
       "isHeadline": false,
-      "coreInsight": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "21位AI一线大牛在北京分享的年度认知，已被300万人围观。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261210_q002",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "originalTitle": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "category": "image-video",
-      "categoryName": "AI绘画/视频",
-      "publishDate": "Wed, 09 Dec 2026 15:22:15 +0000",
-      "crawlDate": "2026-12-10",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516214.html"
-      },
-      "tags": [
-        "媒体",
-        "AI绘画/视频"
-      ],
-      "isHeadline": false,
-      "coreInsight": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261210_q003",
-      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-      "originalTitle": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "originalTitle": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Wed, 09 Dec 2026 10:24:25 +0000",
+      "publishDate": "Thu, 10 Dec 2026 08:54:39 +0000",
       "crawlDate": "2026-12-10",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516191.html"
+        "url": "https://www.qbitai.com/2026/12/516393.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261210_q003",
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "originalTitle": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 10 Dec 2026 07:10:13 +0000",
+      "crawlDate": "2026-12-10",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/516326.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -213,29 +213,6 @@
     },
     {
       "id": "20261210_q005",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "originalTitle": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Wed, 09 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-10",
-      "source": {
-        "name": "Hugging Face",
-        "type": "官方",
-        "url": "https://huggingface.co/blog/recall-eval"
-      },
-      "tags": [
-        "官方",
-        "Agent"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Can Your Agent's Memory Find the Answer? Introducing recall-eval。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261210_q006",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
       "category": "agent",
@@ -258,7 +235,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_q007",
+      "id": "20261210_q006",
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
       "category": "research",
@@ -276,6 +253,29 @@
       ],
       "isHeadline": false,
       "coreInsight": "We’re co-designing an AI research assistant for policymakers.。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261210_q007",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "originalTitle": "The EV transition is coming. What happens to gas stations?",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "crawlDate": "2026-12-10",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+      },
+      "tags": [
+        "媒体",
+        "科研突破"
+      ],
+      "isHeadline": false,
+      "coreInsight": "The EV transition is coming. What happens to gas stations?。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -302,32 +302,9 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261210_q009",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "originalTitle": "The Download: AI maps the world, and reverse game theory",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Wed, 09 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-10",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "The Download: AI maps the world, and reverse game theory。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 14,
+  "total": 13,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
