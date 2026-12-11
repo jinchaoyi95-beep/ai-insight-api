@@ -1,132 +1,61 @@
 {
-  "date": "20261210",
-  "updateTime": "2026-12-10T12:02:39.852Z",
+  "date": "20261211",
+  "updateTime": "2026-12-11T05:25:39.535Z",
   "headlines": [
     {
-      "id": "20261210_001",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "id": "20261211_001",
+      "title": "Investing in San Francisco",
+      "originalTitle": "Investing in San Francisco",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "crawlDate": "2026-12-10",
+      "publishDate": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        "url": "https://openai.com/index/investing-in-san-francisco-housing"
       },
       "tags": [
         "官方",
         "企业动态"
       ],
       "isHeadline": true,
-      "coreInsight": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Investing in San Francisco。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_002",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "crawlDate": "2026-12-10",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-      },
-      "tags": [
-        "官方",
-        "Agent"
-      ],
-      "isHeadline": true,
-      "coreInsight": "How Mazda and OpenAI are rethinking automotive design with Astra。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261210_003",
-      "title": "How much water and electricity does AI use?",
-      "originalTitle": "How much water and electricity does AI use?",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Wed, 09 Dec 2026 09:00:00 GMT",
-      "crawlDate": "2026-12-10",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-      },
-      "tags": [
-        "官方",
-        "科研突破"
-      ],
-      "isHeadline": true,
-      "coreInsight": "How much water and electricity does AI use?。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261210_004",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "id": "20261211_002",
+      "title": "Honoring human rights defenders",
+      "originalTitle": "Honoring human rights defenders",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "crawlDate": "2026-12-10",
+      "publishDate": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/index/vulnerability-response-with-ai"
+        "url": "https://openai.com/index/honoring-human-rights-defenders"
       },
       "tags": [
         "官方",
         "企业动态"
       ],
       "isHeadline": true,
-      "coreInsight": "Scaling a coordinated response to critical vulnerabilities。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Honoring human rights defenders。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_005",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-10",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-      },
-      "tags": [
-        "官方",
-        "开发工具"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Perplexity builds and secures AI search with Codex and Daybreak。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
-    {
-      "id": "20261210_q001",
+      "id": "20261211_003",
       "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
       "originalTitle": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Thu, 10 Dec 2026 10:39:10 +0000",
-      "crawlDate": "2026-12-10",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -136,20 +65,20 @@
         "媒体",
         "Agent"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "21位AI一线大牛在北京分享的年度认知，已被300万人围观。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_q002",
+      "id": "20261211_004",
       "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
       "originalTitle": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 10 Dec 2026 08:54:39 +0000",
-      "crawlDate": "2026-12-10",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -159,20 +88,20 @@
         "媒体",
         "大语言模型"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_q003",
+      "id": "20261211_005",
       "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
       "originalTitle": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 10 Dec 2026 07:10:13 +0000",
-      "crawlDate": "2026-12-10",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -182,89 +111,183 @@
         "媒体",
         "大语言模型"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    }
+  ],
+  "quickBrowse": [
+    {
+      "id": "20261211_q001",
+      "title": "Additional privacy information for Australian users",
+      "originalTitle": "Additional privacy information for Australian users",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "crawlDate": "2026-12-11",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/policies/au-privacy-information"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Additional privacy information for Australian users。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_q004",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "originalTitle": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Wed, 09 Dec 2026 17:04:49 GMT",
-      "crawlDate": "2026-12-10",
+      "id": "20261211_q002",
+      "title": "Reconstructing molecular structures with AI",
+      "originalTitle": "Reconstructing molecular structures with AI",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "crawlDate": "2026-12-11",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Reconstructing molecular structures with AI。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261211_q003",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "crawlDate": "2026-12-11",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": false,
+      "coreInsight": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261211_q004",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "originalTitle": "Training the next Olmo with Google Cloud TPUs",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Thu, 10 Dec 2026 15:05:52 GMT",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
-        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
       },
       "tags": [
         "官方",
-        "Agent"
+        "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Training the next Olmo with Google Cloud TPUs。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_q005",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Wed, 09 Dec 2026 22:30:00 +0000",
-      "crawlDate": "2026-12-10",
+      "id": "20261211_q005",
+      "title": "New updates to SynthID Detector",
+      "originalTitle": "New updates to SynthID Detector",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "Google AI",
         "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
       },
       "tags": [
         "官方",
-        "Agent"
+        "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "Try your Google AI Ultra plan in eligible coding agents。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "New updates to SynthID Detector。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_q006",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-10",
+      "id": "20261211_q006",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "originalTitle": "Search Live adds new visual responses for your voice conversations.",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "Google AI",
         "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
       },
       "tags": [
         "官方",
-        "科研突破"
+        "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "We’re co-designing an AI research assistant for policymakers.。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Search Live adds new visual responses for your voice conversations.。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_q007",
+      "id": "20261211_q007",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "originalTitle": "The Download: An AI doomsday forecast and the end of gas stations",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 10 Dec 2026 13:10:00 +0000",
+      "crawlDate": "2026-12-11",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "The Download: An AI doomsday forecast and the end of gas stations。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261211_q008",
       "title": "The EV transition is coming. What happens to gas stations?",
       "originalTitle": "The EV transition is coming. What happens to gas stations?",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Thu, 10 Dec 2026 11:00:00 +0000",
-      "crawlDate": "2026-12-10",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -281,30 +304,30 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261210_q008",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "originalTitle": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Wed, 09 Dec 2026 14:54:05 +0000",
-      "crawlDate": "2026-12-10",
+      "id": "20261211_q009",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "originalTitle": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "crawlDate": "2026-12-11",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+        "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
       },
       "tags": [
         "媒体",
-        "科研突破"
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "A landmark report forecast AI doom by 2030. We checked if it’s on track。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 13,
+  "total": 14,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
