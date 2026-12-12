@@ -1,15 +1,61 @@
 {
-  "date": "20261211",
-  "updateTime": "2026-12-11T12:49:24.749Z",
+  "date": "20261212",
+  "updateTime": "2026-12-12T05:17:23.539Z",
   "headlines": [
     {
-      "id": "20261211_001",
+      "id": "20261212_001",
+      "title": "Introducing GPT‑6.3 Astra",
+      "originalTitle": "Introducing GPT‑6.3 Astra",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "crawlDate": "2026-12-12",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Introducing GPT‑6.3 Astra。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261212_002",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-12",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261212_003",
       "title": "Investing in San Francisco",
       "originalTitle": "Investing in San Francisco",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "crawlDate": "2026-12-11",
+      "crawlDate": "2026-12-12",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +72,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261211_002",
+      "id": "20261212_004",
       "title": "Honoring human rights defenders",
       "originalTitle": "Honoring human rights defenders",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "crawlDate": "2026-12-11",
+      "crawlDate": "2026-12-12",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,70 +95,24 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261211_003",
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "originalTitle": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Thu, 10 Dec 2026 10:39:10 +0000",
-      "crawlDate": "2026-12-11",
+      "id": "20261212_005",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "originalTitle": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "category": "image-video",
+      "categoryName": "AI绘画/视频",
+      "publishDate": "Fri, 11 Dec 2026 13:53:48 +0000",
+      "crawlDate": "2026-12-12",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516410.html"
+        "url": "https://www.qbitai.com/2026/12/516571.html"
       },
       "tags": [
         "媒体",
-        "Agent"
+        "AI绘画/视频"
       ],
       "isHeadline": true,
-      "coreInsight": "21位AI一线大牛在北京分享的年度认知，已被300万人围观。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261211_004",
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "originalTitle": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 10 Dec 2026 08:54:39 +0000",
-      "crawlDate": "2026-12-11",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516393.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261211_005",
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "originalTitle": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 10 Dec 2026 07:10:13 +0000",
-      "crawlDate": "2026-12-11",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516326.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -120,13 +120,13 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261211_q001",
+      "id": "20261212_q001",
       "title": "Additional privacy information for Australian users",
       "originalTitle": "Additional privacy information for Australian users",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-11",
+      "crawlDate": "2026-12-12",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -143,82 +143,59 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261211_q002",
-      "title": "Reconstructing molecular structures with AI",
-      "originalTitle": "Reconstructing molecular structures with AI",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-11",
+      "id": "20261212_q002",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "originalTitle": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 11 Dec 2026 08:36:54 +0000",
+      "crawlDate": "2026-12-12",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/516554.html"
       },
       "tags": [
-        "官方",
-        "企业动态"
+        "媒体",
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "Reconstructing molecular structures with AI。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261211_q003",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "crawlDate": "2026-12-11",
+      "id": "20261212_q003",
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "originalTitle": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 11 Dec 2026 08:31:46 +0000",
+      "crawlDate": "2026-12-12",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/516549.html"
       },
       "tags": [
-        "官方",
-        "企业动态"
+        "媒体",
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261211_q004",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "originalTitle": "Training the next Olmo with Google Cloud TPUs",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 10 Dec 2026 15:05:52 GMT",
-      "crawlDate": "2026-12-11",
-      "source": {
-        "name": "Hugging Face",
-        "type": "官方",
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Training the next Olmo with Google Cloud TPUs。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261211_q005",
+      "id": "20261212_q004",
       "title": "New updates to SynthID Detector",
       "originalTitle": "New updates to SynthID Detector",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-11",
+      "crawlDate": "2026-12-12",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -235,13 +212,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261211_q006",
+      "id": "20261212_q005",
       "title": "Search Live adds new visual responses for your voice conversations.",
       "originalTitle": "Search Live adds new visual responses for your voice conversations.",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-11",
+      "crawlDate": "2026-12-12",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -258,53 +235,30 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261211_q007",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "originalTitle": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Fri, 11 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-11",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
-      },
-      "tags": [
-        "媒体",
-        "开发工具"
-      ],
-      "isHeadline": false,
-      "coreInsight": "AI is infiltrating IVF. We don’t know if it’s actually helping.。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261211_q008",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "originalTitle": "The Download: An AI doomsday forecast and the end of gas stations",
+      "id": "20261212_q006",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "originalTitle": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Thu, 10 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-11",
+      "publishDate": "Fri, 11 Dec 2026 13:10:00 +0000",
+      "crawlDate": "2026-12-12",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+        "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "The Download: An AI doomsday forecast and the end of gas stations。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 13,
+  "total": 11,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
