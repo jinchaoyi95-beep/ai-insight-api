@@ -1,15 +1,15 @@
 {
-  "date": "20261212",
-  "updateTime": "2026-12-12T12:58:31.140Z",
+  "date": "20261213",
+  "updateTime": "2026-12-13T10:48:30.769Z",
   "headlines": [
     {
-      "id": "20261212_001",
+      "id": "20261213_001",
       "title": "Introducing GPT‑6.3 Astra",
       "originalTitle": "Introducing GPT‑6.3 Astra",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +26,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_002",
+      "id": "20261213_002",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,13 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_003",
+      "id": "20261213_003",
       "title": "Investing in San Francisco",
       "originalTitle": "Investing in San Francisco",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -72,13 +72,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_004",
+      "id": "20261213_004",
       "title": "Honoring human rights defenders",
       "originalTitle": "Honoring human rights defenders",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -95,24 +95,24 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_005",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "originalTitle": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "category": "image-video",
-      "categoryName": "AI绘画/视频",
-      "publishDate": "Fri, 11 Dec 2026 13:53:48 +0000",
-      "crawlDate": "2026-12-12",
+      "id": "20261213_005",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "originalTitle": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Sat, 12 Dec 2026 02:52:20 +0000",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516571.html"
+        "url": "https://www.qbitai.com/2026/12/516705.html"
       },
       "tags": [
         "媒体",
-        "AI绘画/视频"
+        "应用落地"
       ],
       "isHeadline": true,
-      "coreInsight": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "听懂，正在成为端侧智能的“第一瓶颈”。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -120,13 +120,13 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261212_q001",
+      "id": "20261213_q001",
       "title": "Additional privacy information for Australian users",
       "originalTitle": "Additional privacy information for Australian users",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -143,59 +143,59 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_q002",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "originalTitle": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "id": "20261213_q002",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "originalTitle": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Fri, 11 Dec 2026 08:36:54 +0000",
-      "crawlDate": "2026-12-12",
+      "publishDate": "Sat, 12 Dec 2026 04:21:43 +0000",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516554.html"
+        "url": "https://www.qbitai.com/2026/12/516713.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_q003",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "originalTitle": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Fri, 11 Dec 2026 08:31:46 +0000",
-      "crawlDate": "2026-12-12",
+      "id": "20261213_q003",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "originalTitle": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Sat, 12 Dec 2026 02:40:24 +0000",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516549.html"
+        "url": "https://www.qbitai.com/2026/12/516677.html"
       },
       "tags": [
         "媒体",
-        "大语言模型"
+        "Agent"
       ],
       "isHeadline": false,
-      "coreInsight": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "京东这个Personal Agent，已经进化到替我尽孝了。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_q004",
+      "id": "20261213_q004",
       "title": "New updates to SynthID Detector",
       "originalTitle": "New updates to SynthID Detector",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -212,13 +212,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_q005",
+      "id": "20261213_q005",
       "title": "Search Live adds new visual responses for your voice conversations.",
       "originalTitle": "Search Live adds new visual responses for your voice conversations.",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -235,13 +235,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_q006",
+      "id": "20261213_q006",
       "title": "How US and Chinese LLMs Build on Each Other",
       "originalTitle": "How US and Chinese LLMs Build on Each Other",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Sat, 12 Dec 2026 12:21:28 GMT",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "Sebastian Raschka",
         "type": "专家",
@@ -258,13 +258,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261212_q007",
+      "id": "20261213_q007",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "originalTitle": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 11 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-12",
+      "crawlDate": "2026-12-13",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
