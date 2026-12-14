@@ -1,15 +1,15 @@
 {
-  "date": "20261213",
-  "updateTime": "2026-12-13T10:48:30.769Z",
+  "date": "20261214",
+  "updateTime": "2026-12-14T03:24:11.166Z",
   "headlines": [
     {
-      "id": "20261213_001",
+      "id": "20261214_001",
       "title": "Introducing GPT‑6.3 Astra",
       "originalTitle": "Introducing GPT‑6.3 Astra",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "crawlDate": "2026-12-13",
+      "crawlDate": "2026-12-14",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,222 +26,59 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261213_002",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "id": "20261214_002",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "originalTitle": "2026年度AI十大趋势发布｜量子位智库",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-13",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      },
-      "tags": [
-        "官方",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261213_003",
-      "title": "Investing in San Francisco",
-      "originalTitle": "Investing in San Francisco",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "crawlDate": "2026-12-13",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Investing in San Francisco。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261213_004",
-      "title": "Honoring human rights defenders",
-      "originalTitle": "Honoring human rights defenders",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "crawlDate": "2026-12-13",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/honoring-human-rights-defenders"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Honoring human rights defenders。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261213_005",
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "originalTitle": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Sat, 12 Dec 2026 02:52:20 +0000",
-      "crawlDate": "2026-12-13",
+      "publishDate": "Sun, 13 Dec 2026 14:40:54 +0000",
+      "crawlDate": "2026-12-14",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516705.html"
-      },
-      "tags": [
-        "媒体",
-        "应用落地"
-      ],
-      "isHeadline": true,
-      "coreInsight": "听懂，正在成为端侧智能的“第一瓶颈”。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
-    {
-      "id": "20261213_q001",
-      "title": "Additional privacy information for Australian users",
-      "originalTitle": "Additional privacy information for Australian users",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-13",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/policies/au-privacy-information"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Additional privacy information for Australian users。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261213_q002",
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "originalTitle": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Sat, 12 Dec 2026 04:21:43 +0000",
-      "crawlDate": "2026-12-13",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516713.html"
+        "url": "https://www.qbitai.com/2026/12/516918.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
-      "isHeadline": false,
-      "coreInsight": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027。该技术值得关注，建议评估其落地可行性。",
+      "isHeadline": true,
+      "coreInsight": "2026年度AI十大趋势发布｜量子位智库。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261213_q003",
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "originalTitle": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Sat, 12 Dec 2026 02:40:24 +0000",
-      "crawlDate": "2026-12-13",
+      "id": "20261214_003",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "originalTitle": "OpenAI证明π与e代数独立，只用21页",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Sun, 13 Dec 2026 06:30:06 +0000",
+      "crawlDate": "2026-12-14",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/516677.html"
+        "url": "https://www.qbitai.com/2026/12/516837.html"
       },
       "tags": [
         "媒体",
-        "Agent"
-      ],
-      "isHeadline": false,
-      "coreInsight": "京东这个Personal Agent，已经进化到替我尽孝了。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261213_q004",
-      "title": "New updates to SynthID Detector",
-      "originalTitle": "New updates to SynthID Detector",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-13",
-      "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-      },
-      "tags": [
-        "官方",
         "企业动态"
       ],
-      "isHeadline": false,
-      "coreInsight": "New updates to SynthID Detector。该技术值得关注，建议评估其落地可行性。",
+      "isHeadline": true,
+      "coreInsight": "OpenAI证明π与e代数独立，只用21页。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261213_q005",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "originalTitle": "Search Live adds new visual responses for your voice conversations.",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-13",
-      "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Search Live adds new visual responses for your voice conversations.。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261213_q006",
+      "id": "20261214_004",
       "title": "How US and Chinese LLMs Build on Each Other",
       "originalTitle": "How US and Chinese LLMs Build on Each Other",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Sat, 12 Dec 2026 12:21:28 GMT",
-      "crawlDate": "2026-12-13",
+      "crawlDate": "2026-12-14",
       "source": {
         "name": "Sebastian Raschka",
         "type": "专家",
@@ -251,20 +88,68 @@
         "专家",
         "科研突破"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "How US and Chinese LLMs Build on Each Other。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    }
+  ],
+  "quickBrowse": [
+    {
+      "id": "20261214_q001",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "originalTitle": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Sun, 13 Dec 2026 06:52:53 +0000",
+      "crawlDate": "2026-12-14",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/516849.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261213_q007",
+      "id": "20261214_q002",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "originalTitle": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Sun, 13 Dec 2026 04:00:17 +0000",
+      "crawlDate": "2026-12-14",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/516815.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261214_q003",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "originalTitle": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 11 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-13",
+      "crawlDate": "2026-12-14",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -281,7 +166,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 12,
+  "total": 7,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
