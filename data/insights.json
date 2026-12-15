@@ -1,9 +1,55 @@
 {
   "date": "20261215",
-  "updateTime": "2026-12-15T09:36:25.766Z",
+  "updateTime": "2026-12-15T17:38:34.109Z",
   "headlines": [
     {
       "id": "20261215_001",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "originalTitle": "AI use is accelerating. So is the gap between companies.",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "crawlDate": "2026-12-15",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/enterprise-ai-in-2027"
+      },
+      "tags": [
+        "官方",
+        "Agent"
+      ],
+      "isHeadline": true,
+      "coreInsight": "AI use is accelerating. So is the gap between companies.。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261215_002",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "originalTitle": "How Meesho lets AI clear low-risk pull requests",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "crawlDate": "2026-12-15",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+      },
+      "tags": [
+        "官方",
+        "开发工具"
+      ],
+      "isHeadline": true,
+      "coreInsight": "How Meesho lets AI clear low-risk pull requests。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261215_003",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "originalTitle": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "category": "company",
@@ -26,7 +72,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_002",
+      "id": "20261215_004",
       "title": "Meet Skydive",
       "originalTitle": "Meet Skydive",
       "category": "llm",
@@ -49,7 +95,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_003",
+      "id": "20261215_005",
       "title": "Preserving human understanding in the age of superintelligence",
       "originalTitle": "Preserving human understanding in the age of superintelligence",
       "category": "research",
@@ -70,149 +116,126 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261215_004",
-      "title": "Is insurance the answer?",
-      "originalTitle": "Is insurance the answer?",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "crawlDate": "2026-12-15",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/is-insurance-the-answer"
-      },
-      "tags": [
-        "官方",
-        "Agent"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Is insurance the answer?。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261215_005",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "originalTitle": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Tue, 15 Dec 2026 08:30:13 +0000",
-      "crawlDate": "2026-12-15",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517336.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
   "quickBrowse": [
     {
       "id": "20261215_q001",
-      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-      "originalTitle": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "originalTitle": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Tue, 15 Dec 2026 05:58:57 +0000",
+      "publishDate": "Mon, 14 Dec 2026 07:38:20 +0000",
       "crawlDate": "2026-12-15",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517305.html"
+        "url": "https://www.qbitai.com/2026/12/517224.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261215_q002",
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "originalTitle": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Tue, 15 Dec 2026 04:17:01 +0000",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "originalTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 15 Dec 2026 15:13:08 GMT",
       "crawlDate": "2026-12-15",
       "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517293.html"
+        "name": "Hugging Face",
+        "type": "官方",
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
       },
       "tags": [
-        "媒体",
-        "Agent"
+        "官方",
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Building Robust and Domain-Adapted Tabular Foundation Models。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261215_q003",
-      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "originalTitle": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "category": "image-video",
-      "categoryName": "AI绘画/视频",
-      "publishDate": "Tue, 15 Dec 2026 01:58:15 +0000",
+      "title": "How scientists really use AI, according to new data",
+      "originalTitle": "How scientists really use AI, according to new data",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Tue, 15 Dec 2026 15:00:00 +0000",
       "crawlDate": "2026-12-15",
       "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517263.html"
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
       },
       "tags": [
-        "媒体",
-        "AI绘画/视频"
+        "官方",
+        "科研突破"
       ],
       "isHeadline": false,
-      "coreInsight": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "How scientists really use AI, according to new data。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261215_q004",
-      "title": "How US and Chinese LLMs Build on Each Other",
-      "originalTitle": "How US and Chinese LLMs Build on Each Other",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Sat, 12 Dec 2026 12:21:28 GMT",
+      "title": "3 things we learned from 60 million AI interactions",
+      "originalTitle": "3 things we learned from 60 million AI interactions",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Tue, 15 Dec 2026 14:00:00 +0000",
       "crawlDate": "2026-12-15",
       "source": {
-        "name": "Sebastian Raschka",
-        "type": "专家",
-        "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
       },
       "tags": [
-        "专家",
-        "科研突破"
+        "官方",
+        "应用落地"
       ],
       "isHeadline": false,
-      "coreInsight": "How US and Chinese LLMs Build on Each Other。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "3 things we learned from 60 million AI interactions。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261215_q005",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "originalTitle": "The Download: Teaching robots to move and the AI clone economy",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 15 Dec 2026 13:10:00 +0000",
+      "crawlDate": "2026-12-15",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "The Download: Teaching robots to move and the AI clone economy。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261215_q006",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "originalTitle": "AI taught robots to think. Now they need to learn to move.",
       "category": "image-video",
@@ -235,9 +258,9 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_q006",
-      "title": "The AI clone economy",
-      "originalTitle": "The AI clone economy",
+      "id": "20261215_q007",
+      "title": "We might be easier to clone than we think",
+      "originalTitle": "We might be easier to clone than we think",
       "category": "application",
       "categoryName": "应用落地",
       "publishDate": "Mon, 14 Dec 2026 18:07:49 +0000",
@@ -252,30 +275,7 @@
         "应用落地"
       ],
       "isHeadline": false,
-      "coreInsight": "The AI clone economy。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261215_q007",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "originalTitle": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Mon, 14 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-15",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
-      },
-      "tags": [
-        "媒体",
-        "科研突破"
-      ],
-      "isHeadline": false,
-      "coreInsight": "The Download: AI clones of doctors and not-quite-breakthroughs。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "We might be easier to clone than we think。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
