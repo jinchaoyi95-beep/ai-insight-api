@@ -1,15 +1,61 @@
 {
-  "date": "20261215",
-  "updateTime": "2026-12-15T17:38:34.109Z",
+  "date": "20261216",
+  "updateTime": "2026-12-16T05:38:38.915Z",
   "headlines": [
     {
-      "id": "20261215_001",
+      "id": "20261216_001",
+      "title": "The judgement bubble",
+      "originalTitle": "The judgement bubble",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "crawlDate": "2026-12-16",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/the-judgement-bubble"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "The judgement bubble。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261216_002",
+      "title": "Dynamic Weird Machine Programming",
+      "originalTitle": "Dynamic Weird Machine Programming",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "crawlDate": "2026-12-16",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Dynamic Weird Machine Programming。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261216_003",
       "title": "AI use is accelerating. So is the gap between companies.",
       "originalTitle": "AI use is accelerating. So is the gap between companies.",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "crawlDate": "2026-12-15",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +72,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_002",
+      "id": "20261216_004",
       "title": "How Meesho lets AI clear low-risk pull requests",
       "originalTitle": "How Meesho lets AI clear low-risk pull requests",
       "category": "devtool",
       "categoryName": "开发工具",
       "publishDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-15",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,13 +95,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_003",
+      "id": "20261216_005",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "originalTitle": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "crawlDate": "2026-12-15",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -70,86 +116,86 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261215_004",
-      "title": "Meet Skydive",
-      "originalTitle": "Meet Skydive",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "crawlDate": "2026-12-15",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/meet-skydive"
-      },
-      "tags": [
-        "官方",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Meet Skydive。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261215_005",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "originalTitle": "Preserving human understanding in the age of superintelligence",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Mon, 14 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-15",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/preserving-human-understanding"
-      },
-      "tags": [
-        "官方",
-        "科研突破"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Preserving human understanding in the age of superintelligence。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
   "quickBrowse": [
     {
-      "id": "20261215_q001",
-      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-      "originalTitle": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Mon, 14 Dec 2026 07:38:20 +0000",
-      "crawlDate": "2026-12-15",
+      "id": "20261216_q001",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "originalTitle": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Tue, 15 Dec 2026 13:06:02 +0000",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517224.html"
+        "url": "https://www.qbitai.com/2026/12/517454.html"
+      },
+      "tags": [
+        "媒体",
+        "开发工具"
+      ],
+      "isHeadline": false,
+      "coreInsight": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261216_q002",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "originalTitle": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 15 Dec 2026 11:05:05 +0000",
+      "crawlDate": "2026-12-16",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/517395.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_q002",
+      "id": "20261216_q003",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "originalTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 15 Dec 2026 18:00:53 GMT",
+      "crawlDate": "2026-12-16",
+      "source": {
+        "name": "Hugging Face",
+        "type": "官方",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261216_q004",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "originalTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Tue, 15 Dec 2026 15:13:08 GMT",
-      "crawlDate": "2026-12-15",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -166,13 +212,36 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_q003",
+      "id": "20261216_q005",
+      "title": "A more helpful creative agent in Google Flow",
+      "originalTitle": "A more helpful creative agent in Google Flow",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "crawlDate": "2026-12-16",
+      "source": {
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      },
+      "tags": [
+        "官方",
+        "Agent"
+      ],
+      "isHeadline": false,
+      "coreInsight": "A more helpful creative agent in Google Flow。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261216_q006",
       "title": "How scientists really use AI, according to new data",
       "originalTitle": "How scientists really use AI, according to new data",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Tue, 15 Dec 2026 15:00:00 +0000",
-      "crawlDate": "2026-12-15",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -189,36 +258,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_q004",
-      "title": "3 things we learned from 60 million AI interactions",
-      "originalTitle": "3 things we learned from 60 million AI interactions",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "crawlDate": "2026-12-15",
-      "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
-      },
-      "tags": [
-        "官方",
-        "应用落地"
-      ],
-      "isHeadline": false,
-      "coreInsight": "3 things we learned from 60 million AI interactions。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261215_q005",
+      "id": "20261216_q007",
       "title": "The Download: Teaching robots to move and the AI clone economy",
       "originalTitle": "The Download: Teaching robots to move and the AI clone economy",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Tue, 15 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-15",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -235,13 +281,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_q006",
+      "id": "20261216_q008",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "originalTitle": "AI taught robots to think. Now they need to learn to move.",
       "category": "image-video",
       "categoryName": "AI绘画/视频",
       "publishDate": "Tue, 15 Dec 2026 08:24:23 +0000",
-      "crawlDate": "2026-12-15",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -258,13 +304,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261215_q007",
+      "id": "20261216_q009",
       "title": "We might be easier to clone than we think",
       "originalTitle": "We might be easier to clone than we think",
       "category": "application",
       "categoryName": "应用落地",
       "publishDate": "Mon, 14 Dec 2026 18:07:49 +0000",
-      "crawlDate": "2026-12-15",
+      "crawlDate": "2026-12-16",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -281,7 +327,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 12,
+  "total": 14,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
