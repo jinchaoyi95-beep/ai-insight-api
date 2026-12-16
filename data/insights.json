@@ -1,6 +1,6 @@
 {
   "date": "20261216",
-  "updateTime": "2026-12-16T10:35:28.432Z",
+  "updateTime": "2026-12-16T20:50:43.960Z",
   "headlines": [
     {
       "id": "20261216_001",
@@ -96,23 +96,23 @@
     },
     {
       "id": "20261216_005",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "originalTitle": "How Meesho lets AI clear low-risk pull requests",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "originalTitle": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Wed, 16 Dec 2026 09:43:28 +0000",
       "crawlDate": "2026-12-16",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/517538.html"
       },
       "tags": [
-        "官方",
-        "开发工具"
+        "媒体",
+        "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "How Meesho lets AI clear low-risk pull requests。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -121,46 +121,46 @@
   "quickBrowse": [
     {
       "id": "20261216_q001",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "originalTitle": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Tue, 15 Dec 2026 13:06:02 +0000",
-      "crawlDate": "2026-12-16",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517454.html"
-      },
-      "tags": [
-        "媒体",
-        "开发工具"
-      ],
-      "isHeadline": false,
-      "coreInsight": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261216_q002",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "originalTitle": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "originalTitle": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Tue, 15 Dec 2026 11:05:05 +0000",
+      "publishDate": "Wed, 16 Dec 2026 07:33:27 +0000",
       "crawlDate": "2026-12-16",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517395.html"
+        "url": "https://www.qbitai.com/2026/12/517531.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "AI迈向持续在线，模思智能发布MOSS-Live 1.1。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261216_q002",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "originalTitle": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Wed, 16 Dec 2026 07:17:20 +0000",
+      "crawlDate": "2026-12-16",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/517527.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -190,29 +190,6 @@
     },
     {
       "id": "20261216_q004",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "originalTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Tue, 15 Dec 2026 15:13:08 GMT",
-      "crawlDate": "2026-12-16",
-      "source": {
-        "name": "Hugging Face",
-        "type": "官方",
-        "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
-      },
-      "tags": [
-        "官方",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Building Robust and Domain-Adapted Tabular Foundation Models。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261216_q005",
       "title": "A more helpful creative agent in Google Flow",
       "originalTitle": "A more helpful creative agent in Google Flow",
       "category": "agent",
@@ -235,99 +212,53 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_q006",
-      "title": "How scientists really use AI, according to new data",
-      "originalTitle": "How scientists really use AI, according to new data",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Tue, 15 Dec 2026 15:00:00 +0000",
-      "crawlDate": "2026-12-16",
-      "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-      },
-      "tags": [
-        "官方",
-        "科研突破"
-      ],
-      "isHeadline": false,
-      "coreInsight": "How scientists really use AI, according to new data。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261216_q007",
-      "title": "Introducing AI @ Work",
-      "originalTitle": "Introducing AI @ Work",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Wed, 16 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-16",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
-      },
-      "tags": [
-        "媒体",
-        "开发工具"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Introducing AI @ Work。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261216_q008",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "originalTitle": "The Download: Teaching robots to move and the AI clone economy",
+      "id": "20261216_q005",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "originalTitle": "The Download: The internet’s bot takeover and introducing AI @ Work",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Tue, 15 Dec 2026 13:10:00 +0000",
+      "publishDate": "Wed, 16 Dec 2026 14:10:00 +0000",
       "crawlDate": "2026-12-16",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "The Download: Teaching robots to move and the AI clone economy。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "The Download: The internet’s bot takeover and introducing AI @ Work。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_q009",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "originalTitle": "AI taught robots to think. Now they need to learn to move.",
-      "category": "image-video",
-      "categoryName": "AI绘画/视频",
-      "publishDate": "Tue, 15 Dec 2026 08:24:23 +0000",
+      "id": "20261216_q006",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "originalTitle": "Modernizing enterprise infrastructure for AI",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Wed, 16 Dec 2026 13:30:00 +0000",
       "crawlDate": "2026-12-16",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
       },
       "tags": [
         "媒体",
-        "AI绘画/视频"
+        "应用落地"
       ],
       "isHeadline": false,
-      "coreInsight": "AI taught robots to think. Now they need to learn to move.。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Modernizing enterprise infrastructure for AI。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 14,
+  "total": 11,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
