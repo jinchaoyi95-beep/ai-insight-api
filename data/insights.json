@@ -1,49 +1,49 @@
 {
   "date": "20261217",
-  "updateTime": "2026-12-17T03:54:49.572Z",
+  "updateTime": "2026-12-17T17:43:24.629Z",
   "headlines": [
     {
       "id": "20261217_001",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "originalTitle": "How Deutsche Telekom turns conversation into connection",
+      "title": "Global post-election report",
+      "originalTitle": "Global post-election report",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "publishDate": "Thu, 17 Dec 2026 17:00:00 GMT",
       "crawlDate": "2026-12-17",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        "url": "https://openai.com/index/global-post-election-report"
       },
       "tags": [
         "官方",
         "企业动态"
       ],
       "isHeadline": true,
-      "coreInsight": "How Deutsche Telekom turns conversation into connection。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Global post-election report。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261217_002",
-      "title": "Dynamic Weird Machine Programming",
-      "originalTitle": "Dynamic Weird Machine Programming",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "originalTitle": "PerfectTed is making AI everyone’s advantage",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "publishDate": "Thu, 17 Dec 2026 00:00:00 GMT",
       "crawlDate": "2026-12-17",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        "url": "https://openai.com/business/customer-stories/perfectted"
       },
       "tags": [
         "官方",
         "企业动态"
       ],
       "isHeadline": true,
-      "coreInsight": "Dynamic Weird Machine Programming。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "PerfectTed is making AI everyone’s advantage。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -73,29 +73,6 @@
     },
     {
       "id": "20261217_004",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "originalTitle": "AI use is accelerating. So is the gap between companies.",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "crawlDate": "2026-12-17",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/enterprise-ai-in-2027"
-      },
-      "tags": [
-        "官方",
-        "Agent"
-      ],
-      "isHeadline": true,
-      "coreInsight": "AI use is accelerating. So is the gap between companies.。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261217_005",
       "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
       "originalTitle": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
       "category": "llm",
@@ -116,11 +93,57 @@
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261217_005",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "originalTitle": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-17",
+      "source": {
+        "name": "Hugging Face",
+        "type": "官方",
+        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+      },
+      "tags": [
+        "官方",
+        "应用落地"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
   "quickBrowse": [
     {
       "id": "20261217_q001",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "originalTitle": "How Deutsche Telekom turns conversation into connection",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-17",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": false,
+      "coreInsight": "How Deutsche Telekom turns conversation into connection。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261217_q002",
       "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
       "originalTitle": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
       "category": "llm",
@@ -143,7 +166,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261217_q002",
+      "id": "20261217_q003",
       "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
       "originalTitle": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
       "category": "llm",
@@ -166,99 +189,99 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261217_q003",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "originalTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Tue, 15 Dec 2026 18:00:53 GMT",
-      "crawlDate": "2026-12-17",
-      "source": {
-        "name": "Hugging Face",
-        "type": "官方",
-        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-      },
-      "tags": [
-        "官方",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
       "id": "20261217_q004",
-      "title": "A more helpful creative agent in Google Flow",
-      "originalTitle": "A more helpful creative agent in Google Flow",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "originalTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Thu, 17 Dec 2026 17:00:00 +0000",
       "crawlDate": "2026-12-17",
       "source": {
         "name": "Google AI",
         "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
       },
       "tags": [
         "官方",
-        "Agent"
+        "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "A more helpful creative agent in Google Flow。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Try the new Google Finance app on iOS for real-time market data and instant insights.。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261217_q005",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "originalTitle": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "originalTitle": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Wed, 16 Dec 2026 14:10:00 +0000",
+      "publishDate": "Thu, 17 Dec 2026 13:10:00 +0000",
       "crawlDate": "2026-12-17",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "The Download: The internet’s bot takeover and introducing AI @ Work。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "The Download: AI’s year in 10 charts and China’s grip on rare earths。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261217_q006",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "originalTitle": "Modernizing enterprise infrastructure for AI",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Wed, 16 Dec 2026 13:30:00 +0000",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "originalTitle": "Why is the world so worried about China’s control of rare earths?",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Thu, 17 Dec 2026 11:00:00 +0000",
       "crawlDate": "2026-12-17",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+        "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
       },
       "tags": [
         "媒体",
-        "应用落地"
+        "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "Modernizing enterprise infrastructure for AI。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Why is the world so worried about China’s control of rare earths?。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261217_q007",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "originalTitle": "These 10 charts show what changed in AI in 2026",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 17 Dec 2026 09:40:09 +0000",
+      "crawlDate": "2026-12-17",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "These 10 charts show what changed in AI in 2026。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 11,
+  "total": 12,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
