@@ -1,15 +1,15 @@
 {
-  "date": "20261216",
-  "updateTime": "2026-12-16T20:50:43.960Z",
+  "date": "20261217",
+  "updateTime": "2026-12-17T03:54:49.572Z",
   "headlines": [
     {
-      "id": "20261216_001",
+      "id": "20261217_001",
       "title": "How Deutsche Telekom turns conversation into connection",
       "originalTitle": "How Deutsche Telekom turns conversation into connection",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +26,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_002",
+      "id": "20261217_002",
       "title": "Dynamic Weird Machine Programming",
       "originalTitle": "Dynamic Weird Machine Programming",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,13 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_003",
+      "id": "20261217_003",
       "title": "The judgement bubble",
       "originalTitle": "The judgement bubble",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -72,13 +72,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_004",
+      "id": "20261217_004",
       "title": "AI use is accelerating. So is the gap between companies.",
       "originalTitle": "AI use is accelerating. So is the gap between companies.",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -95,13 +95,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_005",
+      "id": "20261217_005",
       "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
       "originalTitle": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Wed, 16 Dec 2026 09:43:28 +0000",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -120,13 +120,13 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261216_q001",
+      "id": "20261217_q001",
       "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
       "originalTitle": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Wed, 16 Dec 2026 07:33:27 +0000",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -143,13 +143,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_q002",
+      "id": "20261217_q002",
       "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
       "originalTitle": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Wed, 16 Dec 2026 07:17:20 +0000",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -166,13 +166,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_q003",
+      "id": "20261217_q003",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "originalTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Tue, 15 Dec 2026 18:00:53 GMT",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -189,13 +189,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_q004",
+      "id": "20261217_q004",
       "title": "A more helpful creative agent in Google Flow",
       "originalTitle": "A more helpful creative agent in Google Flow",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Tue, 15 Dec 2026 18:00:00 +0000",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -212,13 +212,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_q005",
+      "id": "20261217_q005",
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
       "originalTitle": "The Download: The internet’s bot takeover and introducing AI @ Work",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Wed, 16 Dec 2026 14:10:00 +0000",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -235,13 +235,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261216_q006",
+      "id": "20261217_q006",
       "title": "Modernizing enterprise infrastructure for AI",
       "originalTitle": "Modernizing enterprise infrastructure for AI",
       "category": "application",
       "categoryName": "应用落地",
       "publishDate": "Wed, 16 Dec 2026 13:30:00 +0000",
-      "crawlDate": "2026-12-16",
+      "crawlDate": "2026-12-17",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
