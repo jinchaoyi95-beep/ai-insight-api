@@ -1,15 +1,38 @@
 {
-  "date": "20261218",
-  "updateTime": "2026-12-18T17:27:53.832Z",
+  "date": "20261219",
+  "updateTime": "2026-12-19T03:06:01.615Z",
   "headlines": [
     {
-      "id": "20261218_001",
+      "id": "20261219_001",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "crawlDate": "2026-12-19",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      "tags": [
+        "官方",
+        "Agent"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Staying in the loop: Measuring human oversight of agent-mediated AI research。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261219_002",
       "title": "How we built Intelligent UI in ChatGPT",
       "originalTitle": "How we built Intelligent UI in ChatGPT",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-18",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_002",
+      "id": "20261219_003",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
       "category": "image-video",
       "categoryName": "AI绘画/视频",
       "publishDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "crawlDate": "2026-12-18",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,70 +72,47 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_003",
-      "title": "Market beyond your means",
-      "originalTitle": "Market beyond your means",
-      "category": "image-video",
-      "categoryName": "AI绘画/视频",
+      "id": "20261219_004",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "originalTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "category": "devtool",
+      "categoryName": "开发工具",
       "publishDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-18",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/index/market-beyond-your-means"
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
       },
       "tags": [
         "官方",
-        "AI绘画/视频"
+        "开发工具"
       ],
       "isHeadline": true,
-      "coreInsight": "Market beyond your means。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "How a small wealth firm puts ChatGPT, Codex, and dots to work。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_004",
-      "title": "Global post-election report",
-      "originalTitle": "Global post-election report",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "crawlDate": "2026-12-18",
+      "id": "20261219_005",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "originalTitle": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
-        "url": "https://openai.com/index/global-post-election-report"
+        "url": "https://openai.com/business/customer-stories/qodo"
       },
       "tags": [
         "官方",
-        "企业动态"
+        "开发工具"
       ],
       "isHeadline": true,
-      "coreInsight": "Global post-election report。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261218_005",
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "originalTitle": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 17 Dec 2026 11:48:44 +0000",
-      "crawlDate": "2026-12-18",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517821.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": true,
-      "coreInsight": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Qodo reviews code 1.5x as fast with 50% fewer tokens。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -120,105 +120,59 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261218_q001",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "originalTitle": "PerfectTed is making AI everyone’s advantage",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-18",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/business/customer-stories/perfectted"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": false,
-      "coreInsight": "PerfectTed is making AI everyone’s advantage。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261218_q002",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "originalTitle": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Thu, 17 Dec 2026 10:54:26 +0000",
-      "crawlDate": "2026-12-18",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517805.html"
-      },
-      "tags": [
-        "媒体",
-        "开发工具"
-      ],
-      "isHeadline": false,
-      "coreInsight": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261218_q003",
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "originalTitle": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "id": "20261219_q001",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "originalTitle": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Thu, 17 Dec 2026 10:00:11 +0000",
-      "crawlDate": "2026-12-18",
+      "publishDate": "Fri, 18 Dec 2026 13:33:17 +0000",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517786.html"
+        "url": "https://www.qbitai.com/2026/12/517972.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_q004",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "originalTitle": "AIROB消费级四足机器人Brio首次公开亮相",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 17 Dec 2026 09:49:46 +0000",
-      "crawlDate": "2026-12-18",
+      "id": "20261219_q002",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "originalTitle": "对话陈安妮：搞破产了都要做仿生Agent",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Fri, 18 Dec 2026 09:38:27 +0000",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/517780.html"
+        "url": "https://www.qbitai.com/2026/12/517876.html"
       },
       "tags": [
         "媒体",
-        "大语言模型"
+        "Agent"
       ],
       "isHeadline": false,
-      "coreInsight": "AIROB消费级四足机器人Brio首次公开亮相。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "对话陈安妮：搞破产了都要做仿生Agent。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_q005",
+      "id": "20261219_q003",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-18",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -235,13 +189,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_q006",
+      "id": "20261219_q004",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "originalTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 17 Dec 2026 19:24:18 GMT",
-      "crawlDate": "2026-12-18",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -258,13 +212,36 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_q007",
+      "id": "20261219_q005",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "crawlDate": "2026-12-19",
+      "source": {
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      },
+      "tags": [
+        "官方",
+        "Agent"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Google’s 2026 year in review: Research breakthroughs for the agentic era。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261219_q006",
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "originalTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-18",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -281,13 +258,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_q008",
+      "id": "20261219_q007",
       "title": "The Download: Changing Hollywood’s longevity narrative",
       "originalTitle": "The Download: Changing Hollywood’s longevity narrative",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 18 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-18",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -304,13 +281,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261218_q009",
+      "id": "20261219_q008",
       "title": "The shocking methane math of the data center boom",
       "originalTitle": "The shocking methane math of the data center boom",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-18",
+      "crawlDate": "2026-12-19",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -327,7 +304,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 14,
+  "total": 13,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
