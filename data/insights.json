@@ -1,15 +1,15 @@
 {
-  "date": "20261221",
-  "updateTime": "2026-12-21T20:52:09.048Z",
+  "date": "20261222",
+  "updateTime": "2026-12-22T04:52:08.850Z",
   "headlines": [
     {
-      "id": "20261221_001",
+      "id": "20261222_001",
       "title": "Introducing OpenAI Voyager",
       "originalTitle": "Introducing OpenAI Voyager",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +26,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_002",
+      "id": "20261222_002",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,13 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_003",
+      "id": "20261222_003",
       "title": "The next generation of game development",
       "originalTitle": "The next generation of game development",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Mon, 21 Dec 2026 05:44:00 GMT",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -72,13 +72,84 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_004",
+      "id": "20261222_004",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "originalTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-22",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261222_005",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-22",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      },
+      "tags": [
+        "官方",
+        "科研突破"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    }
+  ],
+  "quickBrowse": [
+    {
+      "id": "20261222_q001",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "originalTitle": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Tue, 22 Dec 2026 00:34:48 +0000",
+      "crawlDate": "2026-12-22",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/518477.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261222_q002",
       "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
       "originalTitle": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Mon, 21 Dec 2026 18:42:33 +0000",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -88,68 +159,20 @@
         "媒体",
         "大语言模型"
       ],
-      "isHeadline": true,
+      "isHeadline": false,
       "coreInsight": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_005",
-      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
-      "originalTitle": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
-      "category": "image-video",
-      "categoryName": "AI绘画/视频",
-      "publishDate": "Mon, 21 Dec 2026 10:55:33 +0000",
-      "crawlDate": "2026-12-21",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/518369.html"
-      },
-      "tags": [
-        "媒体",
-        "AI绘画/视频"
-      ],
-      "isHeadline": true,
-      "coreInsight": "AI圈爆火的Coding Video，LibTV100积分一条无限玩。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
-    {
-      "id": "20261221_q001",
-      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-      "originalTitle": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Mon, 21 Dec 2026 10:35:36 +0000",
-      "crawlDate": "2026-12-21",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/518337.html"
-      },
-      "tags": [
-        "媒体",
-        "开发工具"
-      ],
-      "isHeadline": false,
-      "coreInsight": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261221_q002",
+      "id": "20261222_q003",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "originalTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Mon, 21 Dec 2026 17:08:49 GMT",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -166,13 +189,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_q003",
-      "title": "Google’s 70 most helpful tips and prompts of 2026",
-      "originalTitle": "Google’s 70 most helpful tips and prompts of 2026",
+      "id": "20261222_q004",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "originalTitle": "70 of our most helpful tips and prompts of 2026",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Mon, 21 Dec 2026 16:00:00 +0000",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -183,19 +206,42 @@
         "企业动态"
       ],
       "isHeadline": false,
-      "coreInsight": "Google’s 70 most helpful tips and prompts of 2026。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "70 of our most helpful tips and prompts of 2026。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_q004",
+      "id": "20261222_q005",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "originalTitle": "Is It Still Worth Learning to Code in the Age of AI?",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Mon, 21 Dec 2026 23:10:40 GMT",
+      "crawlDate": "2026-12-22",
+      "source": {
+        "name": "Sebastian Raschka",
+        "type": "专家",
+        "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+      },
+      "tags": [
+        "专家",
+        "开发工具"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Is It Still Worth Learning to Code in the Age of AI?。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261222_q006",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "originalTitle": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Sat, 19 Dec 2026 12:51:30 GMT",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "Sebastian Raschka",
         "type": "专家",
@@ -212,13 +258,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_q005",
+      "id": "20261222_q007",
       "title": "Why biologists sense an AI reckoning ahead",
       "originalTitle": "Why biologists sense an AI reckoning ahead",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Mon, 21 Dec 2026 19:26:41 +0000",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -235,13 +281,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_q006",
+      "id": "20261222_q008",
       "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
       "originalTitle": "The Download: AI’s hidden methane problem and our hunt for young innovators",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Mon, 21 Dec 2026 13:10:00 +0000",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -258,13 +304,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261221_q007",
+      "id": "20261222_q009",
       "title": "The six worst technologies of 2026",
       "originalTitle": "The six worst technologies of 2026",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-21",
+      "crawlDate": "2026-12-22",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -281,7 +327,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 12,
+  "total": 14,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
