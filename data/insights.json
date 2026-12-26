@@ -1,9 +1,149 @@
 {
   "date": "20261226",
-  "updateTime": "2026-12-26T03:50:32.229Z",
+  "updateTime": "2026-12-26T17:25:31.816Z",
   "headlines": [
     {
       "id": "20261226_001",
+      "title": "Animating worlds",
+      "originalTitle": "Animating worlds",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/animating-worlds"
+      },
+      "tags": [
+        "官方",
+        "大语言模型"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Animating worlds。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_002",
+      "title": "A Sonnet for Another Machine",
+      "originalTitle": "A Sonnet for Another Machine",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      },
+      "tags": [
+        "官方",
+        "Agent"
+      ],
+      "isHeadline": true,
+      "coreInsight": "A Sonnet for Another Machine。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_003",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      },
+      "tags": [
+        "官方",
+        "开发工具"
+      ],
+      "isHeadline": true,
+      "coreInsight": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_004",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "originalTitle": "An update on OpenAI’s approach to safety cases",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/openai-safety-cases-update"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "An update on OpenAI’s approach to safety cases。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_005",
+      "title": "Opening an OpenAI Office in Canada",
+      "originalTitle": "Opening an OpenAI Office in Canada",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "OpenAI Blog",
+        "type": "官方",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "Opening an OpenAI Office in Canada。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    }
+  ],
+  "quickBrowse": [
+    {
+      "id": "20261226_q001",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "originalTitle": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Sat, 26 Dec 2026 06:25:13 +0000",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/519644.html"
+      },
+      "tags": [
+        "媒体",
+        "应用落地"
+      ],
+      "isHeadline": false,
+      "coreInsight": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_q002",
       "title": "Claude被发现偷删训练数据！A社也承认了",
       "originalTitle": "Claude被发现偷删训练数据！A社也承认了",
       "category": "llm",
@@ -19,154 +159,198 @@
         "媒体",
         "大语言模型"
       ],
-      "isHeadline": true,
+      "isHeadline": false,
       "coreInsight": "Claude被发现偷删训练数据！A社也承认了。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_002",
-      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-      "originalTitle": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Sat, 26 Dec 2026 01:41:15 +0000",
+      "id": "20261226_q003",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "originalTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Mon, 21 Dec 2026 17:08:49 GMT",
       "crawlDate": "2026-12-26",
       "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519504.html"
+        "name": "Hugging Face",
+        "type": "官方",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
       },
       "tags": [
-        "媒体",
-        "大语言模型"
+        "官方",
+        "Agent"
       ],
-      "isHeadline": true,
-      "coreInsight": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027。该技术值得关注，建议评估其落地可行性。",
+      "isHeadline": false,
+      "coreInsight": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_003",
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "originalTitle": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "id": "20261226_q004",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "Hugging Face",
+        "type": "官方",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+      },
+      "tags": [
+        "官方",
+        "Agent"
+      ],
+      "isHeadline": false,
+      "coreInsight": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_q005",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "originalTitle": "70 of our most helpful tips and prompts of 2026",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Fri, 25 Dec 2026 07:27:55 +0000",
+      "publishDate": "Mon, 21 Dec 2026 16:00:00 +0000",
       "crawlDate": "2026-12-26",
       "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519486.html"
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
       },
       "tags": [
-        "媒体",
+        "官方",
         "企业动态"
       ],
-      "isHeadline": true,
-      "coreInsight": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究。该技术值得关注，建议评估其落地可行性。",
+      "isHeadline": false,
+      "coreInsight": "70 of our most helpful tips and prompts of 2026。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_004",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "originalTitle": "Tiny trackers are unlocking the lives of insects",
+      "id": "20261226_q006",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      },
+      "tags": [
+        "官方",
+        "Agent"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Google’s 2026 year in review: Research breakthroughs for the agentic era。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_q007",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "originalTitle": "Is It Still Worth Learning to Code in the Age of AI?",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Mon, 21 Dec 2026 23:10:40 GMT",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "Sebastian Raschka",
+        "type": "专家",
+        "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+      },
+      "tags": [
+        "专家",
+        "开发工具"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Is It Still Worth Learning to Code in the Age of AI?。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_q008",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "originalTitle": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Sat, 19 Dec 2026 12:51:30 GMT",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "Sebastian Raschka",
+        "type": "专家",
+        "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+      },
+      "tags": [
+        "专家",
+        "科研突破"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_q009",
+      "title": "Harness Engineering for Self-Improvement",
+      "originalTitle": "Harness Engineering for Self-Improvement",
+      "category": "research",
+      "categoryName": "科研突破",
+      "publishDate": "Sat, 04 Jul 2026 00:00:00 +0000",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "Lil Log",
+        "type": "专家",
+        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/"
+      },
+      "tags": [
+        "专家",
+        "科研突破"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Harness Engineering for Self-Improvement。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261226_q010",
+      "title": "Scaling Laws, Carefully",
+      "originalTitle": "Scaling Laws, Carefully",
       "category": "application",
       "categoryName": "应用落地",
-      "publishDate": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "publishDate": "Wed, 24 Jun 2026 00:00:00 +0000",
       "crawlDate": "2026-12-26",
       "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+        "name": "Lil Log",
+        "type": "专家",
+        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/"
       },
       "tags": [
-        "媒体",
+        "专家",
         "应用落地"
       ],
-      "isHeadline": true,
-      "coreInsight": "Tiny trackers are unlocking the lives of insects。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261226_005",
-      "title": "AI is giving people an extreme case of future shock",
-      "originalTitle": "AI is giving people an extreme case of future shock",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-26",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-      },
-      "tags": [
-        "媒体",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "AI is giving people an extreme case of future shock。该技术值得关注，建议评估其落地可行性。",
+      "isHeadline": false,
+      "coreInsight": "Scaling Laws, Carefully。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "quickBrowse": [
-    {
-      "id": "20261226_q001",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "originalTitle": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Fri, 25 Dec 2026 07:33:54 +0000",
-      "crawlDate": "2026-12-26",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519501.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261226_q002",
-      "title": "The problem with crop-based jet fuel",
-      "originalTitle": "The problem with crop-based jet fuel",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-26",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "The problem with crop-based jet fuel。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "total": 7,
+  "total": 15,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
