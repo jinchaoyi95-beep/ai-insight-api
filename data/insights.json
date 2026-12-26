@@ -1,178 +1,107 @@
 {
-  "date": "20261225",
-  "updateTime": "2026-12-25T03:52:33.635Z",
+  "date": "20261226",
+  "updateTime": "2026-12-26T03:50:32.229Z",
   "headlines": [
     {
-      "id": "20261225_001",
-      "title": "Animating worlds",
-      "originalTitle": "Animating worlds",
+      "id": "20261226_001",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "originalTitle": "Claude被发现偷删训练数据！A社也承认了",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-25",
+      "publishDate": "Sat, 26 Dec 2026 01:57:19 +0000",
+      "crawlDate": "2026-12-26",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/animating-worlds"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/519593.html"
       },
       "tags": [
-        "官方",
+        "媒体",
         "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "Animating worlds。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Claude被发现偷删训练数据！A社也承认了。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261225_002",
-      "title": "A Sonnet for Another Machine",
-      "originalTitle": "A Sonnet for Another Machine",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-25",
+      "id": "20261226_002",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "originalTitle": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Sat, 26 Dec 2026 01:41:15 +0000",
+      "crawlDate": "2026-12-26",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/519504.html"
       },
       "tags": [
-        "官方",
-        "Agent"
+        "媒体",
+        "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "A Sonnet for Another Machine。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261225_003",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "crawlDate": "2026-12-25",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates"
-      },
-      "tags": [
-        "官方",
-        "开发工具"
-      ],
-      "isHeadline": true,
-      "coreInsight": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261225_004",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "originalTitle": "An update on OpenAI’s approach to safety cases",
+      "id": "20261226_003",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "originalTitle": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
       "category": "company",
       "categoryName": "企业动态",
-      "publishDate": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-25",
+      "publishDate": "Fri, 25 Dec 2026 07:27:55 +0000",
+      "crawlDate": "2026-12-26",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/openai-safety-cases-update"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/519486.html"
       },
       "tags": [
-        "官方",
+        "媒体",
         "企业动态"
       ],
       "isHeadline": true,
-      "coreInsight": "An update on OpenAI’s approach to safety cases。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261225_005",
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "originalTitle": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Fri, 25 Dec 2026 01:13:15 +0000",
-      "crawlDate": "2026-12-25",
+      "id": "20261226_004",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "originalTitle": "Tiny trackers are unlocking the lives of insects",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "crawlDate": "2026-12-26",
       "source": {
-        "name": "量子位",
+        "name": "MIT Technology Review",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519354.html"
+        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
       },
       "tags": [
         "媒体",
-        "Agent"
+        "应用落地"
       ],
       "isHeadline": true,
-      "coreInsight": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
-    {
-      "id": "20261225_q001",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "originalTitle": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 24 Dec 2026 09:46:28 +0000",
-      "crawlDate": "2026-12-25",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519324.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Tiny trackers are unlocking the lives of insects。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261225_q002",
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "originalTitle": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Thu, 24 Dec 2026 09:07:01 +0000",
-      "crawlDate": "2026-12-25",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519301.html"
-      },
-      "tags": [
-        "媒体",
-        "Agent"
-      ],
-      "isHeadline": false,
-      "coreInsight": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261225_q003",
+      "id": "20261226_005",
       "title": "AI is giving people an extreme case of future shock",
       "originalTitle": "AI is giving people an extreme case of future shock",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-25",
+      "crawlDate": "2026-12-26",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -182,20 +111,45 @@
         "媒体",
         "企业动态"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "AI is giving people an extreme case of future shock。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    }
+  ],
+  "quickBrowse": [
+    {
+      "id": "20261226_q001",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "originalTitle": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 25 Dec 2026 07:33:54 +0000",
+      "crawlDate": "2026-12-26",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/519501.html"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261225_q004",
+      "id": "20261226_q002",
       "title": "The problem with crop-based jet fuel",
       "originalTitle": "The problem with crop-based jet fuel",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "crawlDate": "2026-12-25",
+      "crawlDate": "2026-12-26",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -212,7 +166,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 9,
+  "total": 7,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
