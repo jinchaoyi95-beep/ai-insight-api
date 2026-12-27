@@ -1,15 +1,15 @@
 {
-  "date": "20261226",
-  "updateTime": "2026-12-26T17:25:31.816Z",
+  "date": "20261227",
+  "updateTime": "2026-12-27T03:26:41.963Z",
   "headlines": [
     {
-      "id": "20261226_001",
+      "id": "20261227_001",
       "title": "Animating worlds",
       "originalTitle": "Animating worlds",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -26,13 +26,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_002",
+      "id": "20261227_002",
       "title": "A Sonnet for Another Machine",
       "originalTitle": "A Sonnet for Another Machine",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -49,13 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_003",
+      "id": "20261227_003",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "category": "devtool",
       "categoryName": "开发工具",
       "publishDate": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -72,13 +72,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_004",
+      "id": "20261227_004",
       "title": "An update on OpenAI’s approach to safety cases",
       "originalTitle": "An update on OpenAI’s approach to safety cases",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -95,13 +95,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_005",
+      "id": "20261227_005",
       "title": "Opening an OpenAI Office in Canada",
       "originalTitle": "Opening an OpenAI Office in Canada",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "OpenAI Blog",
         "type": "官方",
@@ -120,13 +120,13 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261226_q001",
+      "id": "20261227_q001",
       "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
       "originalTitle": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
       "category": "application",
       "categoryName": "应用落地",
       "publishDate": "Sat, 26 Dec 2026 06:25:13 +0000",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -143,13 +143,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q002",
+      "id": "20261227_q002",
       "title": "Claude被发现偷删训练数据！A社也承认了",
       "originalTitle": "Claude被发现偷删训练数据！A社也承认了",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Sat, 26 Dec 2026 01:57:19 +0000",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -166,13 +166,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q003",
+      "id": "20261227_q003",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "originalTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Mon, 21 Dec 2026 17:08:49 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -189,13 +189,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q004",
+      "id": "20261227_q004",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -212,13 +212,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q005",
+      "id": "20261227_q005",
       "title": "70 of our most helpful tips and prompts of 2026",
       "originalTitle": "70 of our most helpful tips and prompts of 2026",
       "category": "company",
       "categoryName": "企业动态",
       "publishDate": "Mon, 21 Dec 2026 16:00:00 +0000",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -235,13 +235,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q006",
+      "id": "20261227_q006",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "Google AI",
         "type": "官方",
@@ -258,13 +258,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q007",
+      "id": "20261227_q007",
       "title": "Is It Still Worth Learning to Code in the Age of AI?",
       "originalTitle": "Is It Still Worth Learning to Code in the Age of AI?",
       "category": "devtool",
       "categoryName": "开发工具",
       "publishDate": "Mon, 21 Dec 2026 23:10:40 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "Sebastian Raschka",
         "type": "专家",
@@ -281,13 +281,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q008",
+      "id": "20261227_q008",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "originalTitle": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Sat, 19 Dec 2026 12:51:30 GMT",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "Sebastian Raschka",
         "type": "专家",
@@ -304,13 +304,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q009",
+      "id": "20261227_q009",
       "title": "Harness Engineering for Self-Improvement",
       "originalTitle": "Harness Engineering for Self-Improvement",
       "category": "research",
       "categoryName": "科研突破",
       "publishDate": "Sat, 04 Jul 2026 00:00:00 +0000",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "Lil Log",
         "type": "专家",
@@ -327,13 +327,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261226_q010",
+      "id": "20261227_q010",
       "title": "Scaling Laws, Carefully",
       "originalTitle": "Scaling Laws, Carefully",
       "category": "application",
       "categoryName": "应用落地",
       "publishDate": "Wed, 24 Jun 2026 00:00:00 +0000",
-      "crawlDate": "2026-12-26",
+      "crawlDate": "2026-12-27",
       "source": {
         "name": "Lil Log",
         "type": "专家",
