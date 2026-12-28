@@ -1,118 +1,95 @@
 {
-  "date": "20261227",
-  "updateTime": "2026-12-27T17:50:36.198Z",
+  "date": "20261228",
+  "updateTime": "2026-12-28T22:02:51.974Z",
   "headlines": [
     {
-      "id": "20261227_001",
-      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-      "originalTitle": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "id": "20261228_001",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "originalTitle": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Sun, 27 Dec 2026 04:35:02 +0000",
-      "crawlDate": "2026-12-27",
+      "publishDate": "Mon, 28 Dec 2026 05:51:57 +0000",
+      "crawlDate": "2026-12-28",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519794.html"
+        "url": "https://www.qbitai.com/2026/12/519897.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261227_002",
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "originalTitle": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Sun, 27 Dec 2026 04:32:38 +0000",
-      "crawlDate": "2026-12-27",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519778.html"
-      },
-      "tags": [
-        "媒体",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261227_003",
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "originalTitle": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Sun, 27 Dec 2026 02:20:08 +0000",
-      "crawlDate": "2026-12-27",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519770.html"
-      },
-      "tags": [
-        "媒体",
-        "Agent"
-      ],
-      "isHeadline": true,
-      "coreInsight": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261227_004",
-      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "originalTitle": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Sun, 27 Dec 2026 02:15:14 +0000",
-      "crawlDate": "2026-12-27",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519757.html"
-      },
-      "tags": [
-        "媒体",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "原来OpenAI找到了数学猜想的万能钥匙！。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261227_005",
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "originalTitle": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "id": "20261228_002",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "originalTitle": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Sat, 26 Dec 2026 13:50:45 +0000",
-      "crawlDate": "2026-12-27",
+      "publishDate": "Mon, 28 Dec 2026 03:59:39 +0000",
+      "crawlDate": "2026-12-28",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/519737.html"
+        "url": "https://www.qbitai.com/2026/12/519893.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "旧时代密码告危，量子计算创业投资已经抢起来了。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261228_003",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "originalTitle": "6 ways to stick to your 2027 resolutions with Search",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Mon, 28 Dec 2026 16:00:00 +0000",
+      "crawlDate": "2026-12-28",
+      "source": {
+        "name": "Google AI",
+        "type": "官方",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+      },
+      "tags": [
+        "官方",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "6 ways to stick to your 2027 resolutions with Search。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261228_004",
+      "title": "This invisible light could make indoor air safer",
+      "originalTitle": "This invisible light could make indoor air safer",
+      "category": "application",
+      "categoryName": "应用落地",
+      "publishDate": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "crawlDate": "2026-12-28",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+      },
+      "tags": [
+        "媒体",
+        "应用落地"
+      ],
+      "isHeadline": true,
+      "coreInsight": "This invisible light could make indoor air safer。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -120,30 +97,30 @@
   ],
   "quickBrowse": [
     {
-      "id": "20261227_q001",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "originalTitle": "Tiny trackers are unlocking the lives of insects",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Fri, 25 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2026-12-27",
+      "id": "20261228_q001",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "originalTitle": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Mon, 28 Dec 2026 02:58:09 +0000",
+      "crawlDate": "2026-12-28",
       "source": {
-        "name": "MIT Technology Review",
+        "name": "量子位",
         "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+        "url": "https://www.qbitai.com/2026/12/519889.html"
       },
       "tags": [
         "媒体",
-        "应用落地"
+        "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "Tiny trackers are unlocking the lives of insects。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "20%任务吃掉80%Token预算！大模型算账指南来了。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 6,
+  "total": 5,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
