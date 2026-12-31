@@ -1,172 +1,78 @@
 {
   "date": "20261231",
-  "updateTime": "2026-12-31T04:20:41.073Z",
+  "updateTime": "2026-12-31T19:35:25.055Z",
   "headlines": [
     {
       "id": "20261231_001",
-      "title": "Animating worlds",
-      "originalTitle": "Animating worlds",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "originalTitle": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "publishDate": "Thu, 31 Dec 2026 03:41:23 +0000",
       "crawlDate": "2026-12-31",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/animating-worlds"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/520277.html"
       },
       "tags": [
-        "官方",
+        "媒体",
         "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "Animating worlds。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261231_002",
-      "title": "A Sonnet for Another Machine",
-      "originalTitle": "A Sonnet for Another Machine",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "originalTitle": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "category": "image-video",
+      "categoryName": "AI绘画/视频",
+      "publishDate": "Thu, 31 Dec 2026 03:16:53 +0000",
       "crawlDate": "2026-12-31",
       "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2026/12/520260.html"
       },
       "tags": [
-        "官方",
-        "Agent"
+        "媒体",
+        "AI绘画/视频"
       ],
       "isHeadline": true,
-      "coreInsight": "A Sonnet for Another Machine。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261231_003",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "originalTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "category": "agent",
+      "categoryName": "Agent",
+      "publishDate": "Wed, 30 Dec 2026 00:00:00 GMT",
       "crawlDate": "2026-12-31",
       "source": {
-        "name": "OpenAI Blog",
+        "name": "Hugging Face",
         "type": "官方",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        "url": "https://huggingface.co/blog/agentic-resource-discovery"
       },
       "tags": [
         "官方",
-        "开发工具"
+        "Agent"
       ],
       "isHeadline": true,
-      "coreInsight": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20261231_004",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "originalTitle": "An update on OpenAI’s approach to safety cases",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/openai-safety-cases-update"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "An update on OpenAI’s approach to safety cases。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_005",
-      "title": "Opening an OpenAI Office in Canada",
-      "originalTitle": "Opening an OpenAI Office in Canada",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "OpenAI Blog",
-        "type": "官方",
-        "url": "https://openai.com/index/opening-an-openai-office-in-canada"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "Opening an OpenAI Office in Canada。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    }
-  ],
-  "quickBrowse": [
-    {
-      "id": "20261231_q001",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "originalTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Mon, 21 Dec 2026 17:08:49 GMT",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "Hugging Face",
-        "type": "官方",
-        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-      },
-      "tags": [
-        "官方",
-        "Agent"
-      ],
-      "isHeadline": false,
-      "coreInsight": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_q002",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "category": "agent",
-      "categoryName": "Agent",
-      "publishDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "Hugging Face",
-        "type": "官方",
-        "url": "https://huggingface.co/blog/qwen4-harness-adapters"
-      },
-      "tags": [
-        "官方",
-        "Agent"
-      ],
-      "isHeadline": false,
-      "coreInsight": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_q003",
       "title": "60 of our biggest announcements in 2026",
       "originalTitle": "60 of our biggest announcements in 2026",
       "category": "company",
@@ -182,14 +88,14 @@
         "官方",
         "企业动态"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "60 of our biggest announcements in 2026。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20261231_q004",
+      "id": "20261231_005",
       "title": "The latest AI news we announced in December 2026",
       "originalTitle": "The latest AI news we announced in December 2026",
       "category": "company",
@@ -205,152 +111,62 @@
         "官方",
         "企业动态"
       ],
-      "isHeadline": false,
+      "isHeadline": true,
       "coreInsight": "The latest AI news we announced in December 2026。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_q005",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "originalTitle": "6 ways to stick to your 2027 resolutions with Search",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Mon, 28 Dec 2026 16:00:00 +0000",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": false,
-      "coreInsight": "6 ways to stick to your 2027 resolutions with Search。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_q006",
-      "title": "Is It Still Worth Learning to Code in the Age of AI?",
-      "originalTitle": "Is It Still Worth Learning to Code in the Age of AI?",
-      "category": "devtool",
-      "categoryName": "开发工具",
-      "publishDate": "Mon, 21 Dec 2026 23:10:40 GMT",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "Sebastian Raschka",
-        "type": "专家",
-        "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
-      },
-      "tags": [
-        "专家",
-        "开发工具"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Is It Still Worth Learning to Code in the Age of AI?。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_q007",
-      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "originalTitle": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Sat, 19 Dec 2026 12:51:30 GMT",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "Sebastian Raschka",
-        "type": "专家",
-        "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
-      },
-      "tags": [
-        "专家",
-        "科研突破"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_q008",
-      "title": "Harness Engineering for Self-Improvement",
-      "originalTitle": "Harness Engineering for Self-Improvement",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Sat, 04 Jul 2026 00:00:00 +0000",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "Lil Log",
-        "type": "专家",
-        "url": "https://lilianweng.github.io/posts/2026-07-04-harness/"
-      },
-      "tags": [
-        "专家",
-        "科研突破"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Harness Engineering for Self-Improvement。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_q009",
-      "title": "Scaling Laws, Carefully",
-      "originalTitle": "Scaling Laws, Carefully",
-      "category": "application",
-      "categoryName": "应用落地",
-      "publishDate": "Wed, 24 Jun 2026 00:00:00 +0000",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "Lil Log",
-        "type": "专家",
-        "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/"
-      },
-      "tags": [
-        "专家",
-        "应用落地"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Scaling Laws, Carefully。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20261231_q010",
-      "title": "Why We Think",
-      "originalTitle": "Why We Think",
-      "category": "research",
-      "categoryName": "科研突破",
-      "publishDate": "Thu, 01 May 2025 00:00:00 +0000",
-      "crawlDate": "2026-12-31",
-      "source": {
-        "name": "Lil Log",
-        "type": "专家",
-        "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/"
-      },
-      "tags": [
-        "专家",
-        "科研突破"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Why We Think。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 15,
+  "quickBrowse": [
+    {
+      "id": "20261231_q001",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "originalTitle": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Thu, 31 Dec 2026 12:06:14 GMT",
+      "crawlDate": "2026-12-31",
+      "source": {
+        "name": "Sebastian Raschka",
+        "type": "专家",
+        "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+      },
+      "tags": [
+        "专家",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "The State of LLMs 2026: What Changed, What Worked, and What’s Next。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20261231_q002",
+      "title": "Job titles of the future: Neural implant trainer",
+      "originalTitle": "Job titles of the future: Neural implant trainer",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "crawlDate": "2026-12-31",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Job titles of the future: Neural implant trainer。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    }
+  ],
+  "total": 7,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
