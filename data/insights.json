@@ -1,6 +1,6 @@
 {
   "date": "20270101",
-  "updateTime": "2027-01-01T04:39:20.234Z",
+  "updateTime": "2027-01-01T19:31:06.958Z",
   "headlines": [
     {
       "id": "20270101_001",
@@ -54,7 +54,7 @@
       "originalTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "category": "agent",
       "categoryName": "Agent",
-      "publishDate": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "publishDate": "Thu, 31 Dec 2026 00:00:00 GMT",
       "crawlDate": "2027-01-01",
       "source": {
         "name": "Hugging Face",
@@ -67,52 +67,6 @@
       ],
       "isHeadline": true,
       "coreInsight": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20270101_004",
-      "title": "60 of our biggest announcements in 2026",
-      "originalTitle": "60 of our biggest announcements in 2026",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "crawlDate": "2027-01-01",
-      "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "60 of our biggest announcements in 2026。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20270101_005",
-      "title": "The latest AI news we announced in December 2026",
-      "originalTitle": "The latest AI news we announced in December 2026",
-      "category": "company",
-      "categoryName": "企业动态",
-      "publishDate": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "crawlDate": "2027-01-01",
-      "source": {
-        "name": "Google AI",
-        "type": "官方",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
-      },
-      "tags": [
-        "官方",
-        "企业动态"
-      ],
-      "isHeadline": true,
-      "coreInsight": "The latest AI news we announced in December 2026。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
@@ -213,6 +167,29 @@
     },
     {
       "id": "20270101_q005",
+      "title": "Until breathing feels good",
+      "originalTitle": "Until breathing feels good",
+      "category": "llm",
+      "categoryName": "大语言模型",
+      "publishDate": "Fri, 01 Jan 2027 10:00:00 +0000",
+      "crawlDate": "2027-01-01",
+      "source": {
+        "name": "MIT Technology Review",
+        "type": "媒体",
+        "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+      },
+      "tags": [
+        "媒体",
+        "大语言模型"
+      ],
+      "isHeadline": false,
+      "coreInsight": "Until breathing feels good。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20270101_q006",
       "title": "Job titles of the future: Neural implant trainer",
       "originalTitle": "Job titles of the future: Neural implant trainer",
       "category": "llm",
@@ -235,7 +212,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     }
   ],
-  "total": 10,
+  "total": 9,
   "categories": {
     "llm": "大语言模型",
     "image-video": "AI绘画/视频",
