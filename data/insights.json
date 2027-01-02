@@ -1,15 +1,15 @@
 {
-  "date": "20270101",
-  "updateTime": "2027-01-01T19:31:06.958Z",
+  "date": "20270102",
+  "updateTime": "2027-01-02T04:03:06.623Z",
   "headlines": [
     {
-      "id": "20270101_001",
+      "id": "20270102_001",
       "title": "这年头具身大模型的就业面，属实有点广了啊…",
       "originalTitle": "这年头具身大模型的就业面，属实有点广了啊…",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 31 Dec 2026 08:16:03 +0000",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -26,13 +26,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20270101_002",
+      "id": "20270102_002",
       "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
       "originalTitle": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 31 Dec 2026 08:08:17 +0000",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -49,13 +49,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20270101_003",
+      "id": "20270102_003",
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "originalTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "category": "agent",
       "categoryName": "Agent",
       "publishDate": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "Hugging Face",
         "type": "官方",
@@ -74,13 +74,13 @@
   ],
   "quickBrowse": [
     {
-      "id": "20270101_q001",
+      "id": "20270102_q001",
       "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
       "originalTitle": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 31 Dec 2026 07:51:19 +0000",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -97,13 +97,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20270101_q002",
+      "id": "20270102_q002",
       "title": "清华三兄弟：Skydive还需要更本质的创新",
       "originalTitle": "清华三兄弟：Skydive还需要更本质的创新",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 31 Dec 2026 07:40:32 +0000",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -120,13 +120,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20270101_q003",
+      "id": "20270102_q003",
       "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
       "originalTitle": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 31 Dec 2026 06:30:02 +0000",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "量子位",
         "type": "媒体",
@@ -143,13 +143,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20270101_q004",
+      "id": "20270102_q004",
       "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
       "originalTitle": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Thu, 31 Dec 2026 12:06:14 GMT",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "Sebastian Raschka",
         "type": "专家",
@@ -166,13 +166,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20270101_q005",
+      "id": "20270102_q005",
       "title": "Until breathing feels good",
       "originalTitle": "Until breathing feels good",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Fri, 01 Jan 2027 10:00:00 +0000",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
@@ -189,13 +189,13 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20270101_q006",
+      "id": "20270102_q006",
       "title": "Job titles of the future: Neural implant trainer",
       "originalTitle": "Job titles of the future: Neural implant trainer",
       "category": "llm",
       "categoryName": "大语言模型",
       "publishDate": "Wed, 30 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2027-01-01",
+      "crawlDate": "2027-01-02",
       "source": {
         "name": "MIT Technology Review",
         "type": "媒体",
