@@ -1,55 +1,101 @@
 {
   "date": "20270102",
-  "updateTime": "2027-01-02T04:03:06.623Z",
+  "updateTime": "2027-01-02T17:57:02.896Z",
   "headlines": [
     {
       "id": "20270102_001",
-      "title": "这年头具身大模型的就业面，属实有点广了啊…",
-      "originalTitle": "这年头具身大模型的就业面，属实有点广了啊…",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "originalTitle": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Thu, 31 Dec 2026 08:16:03 +0000",
+      "publishDate": "Fri, 01 Jan 2027 14:33:22 +0000",
       "crawlDate": "2027-01-02",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/520408.html"
+        "url": "https://www.qbitai.com/2027/01/520632.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "这年头具身大模型的就业面，属实有点广了啊…。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20270102_002",
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "originalTitle": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "originalTitle": "把AI训疯的研究，顶会ICLR给全满分",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Thu, 31 Dec 2026 08:08:17 +0000",
+      "publishDate": "Fri, 01 Jan 2027 08:24:00 +0000",
       "crawlDate": "2027-01-02",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/520409.html"
+        "url": "https://www.qbitai.com/2027/01/520618.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": true,
-      "coreInsight": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "把AI训疯的研究，顶会ICLR给全满分。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20270102_003",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "originalTitle": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "category": "devtool",
+      "categoryName": "开发工具",
+      "publishDate": "Fri, 01 Jan 2027 08:22:55 +0000",
+      "crawlDate": "2027-01-02",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2027/01/520603.html"
+      },
+      "tags": [
+        "媒体",
+        "开发工具"
+      ],
+      "isHeadline": true,
+      "coreInsight": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20270102_004",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "originalTitle": "OpenAI也在偷偷回传用户隐私数据……",
+      "category": "company",
+      "categoryName": "企业动态",
+      "publishDate": "Fri, 01 Jan 2027 07:35:00 +0000",
+      "crawlDate": "2027-01-02",
+      "source": {
+        "name": "量子位",
+        "type": "媒体",
+        "url": "https://www.qbitai.com/2027/01/520518.html"
+      },
+      "tags": [
+        "媒体",
+        "企业动态"
+      ],
+      "isHeadline": true,
+      "coreInsight": "OpenAI也在偷偷回传用户隐私数据……。该技术值得关注，建议评估其落地可行性。",
+      "scenarios": "企业级应用、开发者工具",
+      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
+      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
+    },
+    {
+      "id": "20270102_005",
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "originalTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "category": "agent",
@@ -75,75 +121,52 @@
   "quickBrowse": [
     {
       "id": "20270102_q001",
-      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-      "originalTitle": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "originalTitle": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
       "category": "llm",
       "categoryName": "大语言模型",
-      "publishDate": "Thu, 31 Dec 2026 07:51:19 +0000",
+      "publishDate": "Fri, 01 Jan 2027 07:36:24 +0000",
       "crawlDate": "2027-01-02",
       "source": {
         "name": "量子位",
         "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/520392.html"
+        "url": "https://www.qbitai.com/2027/01/520542.html"
       },
       "tags": [
         "媒体",
         "大语言模型"
       ],
       "isHeadline": false,
-      "coreInsight": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20270102_q002",
-      "title": "清华三兄弟：Skydive还需要更本质的创新",
-      "originalTitle": "清华三兄弟：Skydive还需要更本质的创新",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 31 Dec 2026 07:40:32 +0000",
+      "title": "My AI Predictions for 2027",
+      "originalTitle": "My AI Predictions for 2027",
+      "category": "image-video",
+      "categoryName": "AI绘画/视频",
+      "publishDate": "Sat, 02 Jan 2027 05:12:57 GMT",
       "crawlDate": "2027-01-02",
       "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/520348.html"
+        "name": "Sebastian Raschka",
+        "type": "专家",
+        "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756"
       },
       "tags": [
-        "媒体",
-        "大语言模型"
+        "专家",
+        "AI绘画/视频"
       ],
       "isHeadline": false,
-      "coreInsight": "清华三兄弟：Skydive还需要更本质的创新。该技术值得关注，建议评估其落地可行性。",
+      "coreInsight": "My AI Predictions for 2027。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
       "id": "20270102_q003",
-      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-      "originalTitle": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Thu, 31 Dec 2026 06:30:02 +0000",
-      "crawlDate": "2027-01-02",
-      "source": {
-        "name": "量子位",
-        "type": "媒体",
-        "url": "https://www.qbitai.com/2026/12/520322.html"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20270102_q004",
       "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
       "originalTitle": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
       "category": "llm",
@@ -166,7 +189,7 @@
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
     },
     {
-      "id": "20270102_q005",
+      "id": "20270102_q004",
       "title": "Until breathing feels good",
       "originalTitle": "Until breathing feels good",
       "category": "llm",
@@ -184,29 +207,6 @@
       ],
       "isHeadline": false,
       "coreInsight": "Until breathing feels good。该技术值得关注，建议评估其落地可行性。",
-      "scenarios": "企业级应用、开发者工具",
-      "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
-      "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
-    },
-    {
-      "id": "20270102_q006",
-      "title": "Job titles of the future: Neural implant trainer",
-      "originalTitle": "Job titles of the future: Neural implant trainer",
-      "category": "llm",
-      "categoryName": "大语言模型",
-      "publishDate": "Wed, 30 Dec 2026 10:00:00 +0000",
-      "crawlDate": "2027-01-02",
-      "source": {
-        "name": "MIT Technology Review",
-        "type": "媒体",
-        "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
-      },
-      "tags": [
-        "媒体",
-        "大语言模型"
-      ],
-      "isHeadline": false,
-      "coreInsight": "Job titles of the future: Neural implant trainer。该技术值得关注，建议评估其落地可行性。",
       "scenarios": "企业级应用、开发者工具",
       "techKeywords": "AI大模型(Large Language Model)：基于Transformer架构的预训练语言模型，具备强大的文本理解和生成能力。",
       "productDesign": "可关注该技术在现有产品中的集成可能性，评估用户体验提升空间。"
